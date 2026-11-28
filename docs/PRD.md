@@ -1,11 +1,11 @@
-# PRD — Thami Sithole Portfolio (v1.8)
+# PRD — Thami Sithole Portfolio (v1.9)
 
-**Status:** v1.7 shipped as PR #26, v1.8 in review · **Owner:** Thami Sithole · **Date:** 2026-11-28 · **Supersedes:** v1.7
-**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.7
+**Status:** v1.8 shipped as PR #27, v1.9 in review · **Owner:** Thami Sithole · **Date:** 2026-11-28 · **Supersedes:** v1.8
+**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.8
 
 > **Scope reset:** this pass is about a fully responsive, functional, reliably building portfolio. All strong projects are in scope as content. Per-project accuracy fixes are a later backlog item, not a blocker.  
 > **Craft refresh (v1.3):** the higgsfield-websites design recipe now applies to the Stitch prompts. This changes the palette, type pairing, icon set, motion and CTA copy, and adds generated visual assets. These are in scope and mirrored in the plan.  
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #26. The current versions are in review on `feat/contact-links`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #27. The current versions are in review on `feat/about-intro`. Per-project content corrections stay in the user-led backlog.
 > **Doc parity rule:** any scope change here must be mirrored in the implementation plan, and vice versa.
 
 ## 1. Vision
@@ -49,7 +49,7 @@ Recorded as the pre-build problem statement; shipped scope is in §10 and §13.
 - Link both GitHub accounts (`ThamiSithole` and `ThamiRoneo`) and the Straina PR.
 - Add a dedicated `/skills` route if needed later; skills stay in `/about` for this pass.
 
-**Closed in T13 (2026-11-28) for the `/projects` page only:** Straina attribution there now lists only verifiable feature work and PR #66. The CI, deploy and release ownership claim was removed after git-history review showed those files were authored by another team member. The same stale claim in `/about` and its S3 prompt stays in the About PR backlog.
+**Closed across the site in T15 (2026-11-28):** T13 closed the `/projects` wording with verifiable feature work and PR #66 after git-history review showed the CI, deploy and release files were authored by another team member. T15 removes the stale ownership claim from the `/about` intro and its S3 prompt; About now mentions Straina only as a team build.
 
 **In scope from v1.3 (higgsfield-websites craft lens, applied to Stitch prompts and implementation):**
 - Replace the near-black plus cyan/violet two-accent scheme with one slate base and one coral accent.
@@ -73,7 +73,7 @@ Keep the four existing routes: `/`, `/about`, `/projects`, `/contact`.
 - **Header:** fixed, horizontally centred glass pill with a 1px outline; name/logo, desktop nav links and mobile toggle sit inside it. The mobile dropdown opens in a glass panel below the pill; toggle keeps `aria-expanded`/`aria-controls`, closes on route change and Escape, and returns focus to the toggle.
 - **Home:** intro, featured projects (first three), working principles, clear "View projects" link. Hero uses the generated grade pair and one signature motion effect, with the profile card docked to its right edge on desktop, wide enough for the role line on one line and vertically centered against the primary copy, and stacked inside the card below the primary copy on smaller screens. The card shows the profile portrait and a small decorative monogram. The hero leads with an "AI-augmented software engineer" role line and a plain sentence about building AI-integrated software, and its CTA row adds "Open LinkedIn" alongside "View projects" and "Get in touch".
 - **Projects:** full project grid with category filter, status badges and shadcn technology badges with local brand or decorative lucide icons on each card.
-- **About:** background, focus areas, toolkit, GitHub links, and the same profile portrait in the intro.
+- **About:** background, focus areas, toolkit, GitHub links, and the same profile portrait in the intro. The intro leads with the approved first-person note and an AI-augmented software engineer role line; the toolkit stays icon and label.
 - **Contact:** email, LinkedIn, GitHub and current work links. Email is the primary contact channel. The link cards use the agreed CTA labels, with the exact strings `Thamironeo.sithole@gmail.com` and `https://www.linkedin.com/in/thami-sithole-71566b143/`. External cards carry a screen-reader new-tab cue; the dual-GitHub identity cleanup stays deferred.
 - **Footer:** repeat key links, the ThamiRoneo profile CTA and repository links where relevant. No second profile switcher was added.
 - **404:** simple, on-brand not-found page with generated artwork and a link home.
@@ -94,7 +94,7 @@ Keep the four existing routes: `/`, `/about`, `/projects`, `/contact`.
 - One corner radius: 12px on cards, badges, inputs and controls. The fixed header nav pill is the only 999px exception; no other mixed radii.
 - 8pt spacing scale; consistent card padding and gaps at every breakpoint.
 - Every multi-column section declares its below-640px collapse behaviour explicitly.
-- Headline at most 8 words and two desktop lines; subtext at most 25 words.
+- Headline at most 8 words and two desktop lines; subtext at most 25 words. The user-approved About intro in T15 is an explicit exception: its heading and three paragraphs ship verbatim despite exceeding those caps.
 - No horizontal scroll at 320, 375, 414, 768, 1024 or 1440px.
 
 ### 7.2 Project cards and filtering
@@ -236,7 +236,14 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 - `/contact` now leads with an email card labelled `"Get in touch"` using `mailto:Thamironeo.sithole@gmail.com`, followed by `"Open LinkedIn"` using `https://www.linkedin.com/in/thami-sithole-71566b143/`.
 - The existing `"Open GitHub"`, `"Current focus"` and `"View projects"` labels are unchanged. The intro now names email as the quickest channel, and external link cards carry a screen-reader new-tab cue.
 - The plan, PRD and S4 prompt record the same four cards in the same order. No footer, nav, route, dependency or CTA label outside `/contact` changes.
-- `npm run check`, a six-width browser pass on `/contact`, keyboard link pass and two-axis review are required before merge. This slice is implemented on `feat/contact-links`, pending PR.
+- `npm run check`, a six-width browser pass on `/contact`, keyboard link pass and two-axis review passed; T14 shipped as PR #27.
+
+### T15 verification record (2026-11-28)
+
+- The user approved the exact About intro before implementation. The heading now reads `"I am an AI-augmented software engineer building products end to end."`
+- The three intro paragraphs use the approved first-person note verbatim, with no em/en-dashes and no claim that Thami owned Straina CI, deployment or release work.
+- The profile portrait, focus rows, nine icon-and-label toolkit items, `"Open GitHub"` card and `"View projects"` closing link are unchanged. Screenshot slots stay deferred; no toolkit icon-only restyle is attempted.
+- `npm run check`, a six-width browser pass on `/about`, keyboard pass and two-axis review are required before merge. This slice is implemented on `feat/about-intro`, pending PR.
 
 ### LCP lab verification (2026-11-28)
 
@@ -258,7 +265,7 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 
 ## 12. Cross-document coverage
 
-The implementation plan’s section 10 contains the full PRD → task coverage map and the reverse task → PRD check. T10 to T13 are recorded as shipped in all three documents; T14 is tracked here, in the plan and in the S4 prompt. This PRD defines requirements and scope; the plan defines tasks, files, verification and risks. The Stitch prompts define screen-level design detail. None may add scope without updating the others.
+The implementation plan’s section 10 contains the full PRD → task coverage map and the reverse task → PRD check. T10 to T14 are recorded as shipped in all three documents; T15 is tracked here, in the plan and in the S3 prompt. This PRD defines requirements and scope; the plan defines tasks, files, verification and risks. The Stitch prompts define screen-level design detail. None may add scope without updating the others.
 
 ## 13. Shipped record
 
@@ -276,8 +283,9 @@ The implementation plan’s section 10 contains the full PRD → task coverage m
 | [#24](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/24) | Record LCP lab verification and the Speed Insights Plus gate | merged 28 Nov 2026 |
 | [#25](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/25) | Personalise Home: AI-augmented role line, LinkedIn CTA and principles | merged 28 Nov 2026 |
 | [#26](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/26) | Personalise Projects: captioned screen evidence and accurate Straina role | merged 28 Nov 2026 |
+| [#27](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/27) | Personalise Contact: email and LinkedIn links | merged 28 Nov 2026 |
 
-Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed by T13; the remaining items stay in the user-led backlog.
+Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13; T15 removes the remaining `/about` claim and is pending PR. The other items stay in the user-led backlog.
 
 ---
 Related: [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) · [`docs/designs/stitch-prompts.md`](./designs/stitch-prompts.md) · [[Home]]

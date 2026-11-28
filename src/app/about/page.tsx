@@ -50,23 +50,22 @@ export default function AboutPage() {
         />
         <div>
           <h1 className="text-fluid-lg font-extrabold tracking-tight text-text">
-            I am an AI-engineering student building products end to end.
+            I am an AI-augmented software engineer building products end to end.
           </h1>
           <div className="mt-8 space-y-5 text-base leading-relaxed text-muted">
             <p>
-              My work spans coursework, individual projects and team builds. On Straina I handled CI,
-              deployment and release work alongside frontend and backend features: hotspot alerts,
-              user and role management, source management and an offline hook.
+              I am an AI-augmented software engineer working across frontend, backend and data. I like
+              starting with the real constraint behind a request, then making the decision visible in
+              tests, permissions and a clear interface.
             </p>
             <p>
-              On StokvelOS I focused on the Phase 2 foundations: authentication, groups, invitations,
-              member settings and database-enforced permissions. The goal is always the same: make
-              the system understandable to a user and provable to a reviewer.
+              My recent work spans StokvelOS group savings, the EdTech Assistant and team builds like
+              Straina. The thread through them is the same: make the system understandable to a user
+              and provable to a reviewer.
             </p>
             <p>
-              I am most useful where product thinking and engineering meet: turning a real constraint
-              into a clear interface, then backing it with tests and a deployment other people can
-              trust.
+              I am most useful where product thinking and engineering meet, and I stay curious about
+              the person who has to use what we ship.
             </p>
           </div>
         </div>

@@ -1,10 +1,10 @@
 # Stitch Prompts — Thami Sithole Portfolio
 
-**Version:** v1.6 · **Date:** 2026-11-28
-**Source:** [`../PRD.md`](../PRD.md) v1.8 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.7
+**Version:** v1.7 · **Date:** 2026-11-28
+**Source:** [`../PRD.md`](../PRD.md) v1.9 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.8
 **Method:** higgsfield-websites craft rules applied as a refinement lens. The build stack stays Next.js 15 + Vercel as locked in the PRD and plan.
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #26. The current versions are in review on `feat/contact-links`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #27. The current versions are in review on `feat/about-intro`. Per-project content corrections stay in the user-led backlog.
 
 ## Prompt conventions
 
@@ -58,7 +58,7 @@ Background treatment: slate base with a very subtle warm paper grain plate from 
 - Inter is not used anywhere in the page. It remains only in the cover-composition tool, which is not page UI.
 - Fluid headings using `clamp()` per PRD §7.1. Hero `text-4xl sm:text-6xl`, page title `text-4xl sm:text-5xl`, section title `text-3xl`, card title `text-xl` or `text-2xl` when featured.
 - Body: 16px minimum with 1.5 to 1.7 line height, max 65 characters per line. Secondary copy: 14px.
-- Headline at most 8 words and 2 lines on desktop. Subtext at most 25 words.
+- Headline at most 8 words and 2 lines on desktop. Subtext at most 25 words. The user-approved About heading and three intro paragraphs in S3 are exempt in T15.
 - No em-dashes or en-dashes in any visible string.
 
 ### Spacing and shape
@@ -191,8 +191,12 @@ Design screen "S3" for my responsive web portfolio at **1440 × 900 desktop** an
 
 - `SiteHeader` with active `"About"`.
 - `anime-thami.png` profile portrait: 96px square below 640px, 128px beside the heading on larger screens, using the 12px card radius.
-- No eyebrow. Page heading `"I am an AI-engineering student building products end to end."`.
-- Three paragraphs of at most 25 words each: Straina CI, deployment and release work plus features; StokvelOS Phase 2 foundations; a product-plus-engineering closing note. **Deferred:** the Straina CI, deployment and release wording is stale and is corrected in the About PR, not in T13; T13 corrects only the `/projects` role and highlights.
+- No eyebrow. Page heading `"I am an AI-augmented software engineer building products end to end."` (T15 exception to the 8-word headline cap).
+- Three intro paragraphs, approved verbatim by the user in T15 and exempt from the 25-word subtext cap:
+  1. `"I am an AI-augmented software engineer working across frontend, backend and data. I like starting with the real constraint behind a request, then making the decision visible in tests, permissions and a clear interface."`
+  2. `"My recent work spans StokvelOS group savings, the EdTech Assistant and team builds like Straina. The thread through them is the same: make the system understandable to a user and provable to a reviewer."`
+  3. `"I am most useful where product thinking and engineering meet, and I stay curious about the person who has to use what we ship."`
+- No Straina CI, deployment or release ownership claim. The stale T13 wording is closed here; `/about` now mentions Straina only as a team build.
 - Section `"Where I focus"` with three staggered rows, not three equal cards: `"Frontend"`, `"Backend & data"`, `"Release engineering"`. Alternate the alignment of the note column.
 - Section `"Toolkit"` with nine icon-and-label items, one local brand SVG per stack, decorative and hidden from screen readers: `"TypeScript"`, `"React"`, `"Next.js"`, `"Tailwind CSS"`, `"PostgreSQL"`, `"Supabase"`, `"Vitest"`, `"GitHub Actions"`, `"Vercel"`.
 - CTA card `"Want to see the code?"` with a single framed block CTA `"Open GitHub"`, its own garment. No text arrow glyph.
@@ -210,7 +214,7 @@ Design screen "S3" for my responsive web portfolio at **1440 × 900 desktop** an
 - Offline: N/A — no offline mode in this pass.
 - Success: N/A — view-only page.
 
-**Sample content:** `"Thami Sithole"`, `"Straina"`, `"StokvelOS"`, `"South Africa"`, `"2026-11-24"`.
+**Sample content:** `"Thami Sithole"`, `"Straina"`, `"StokvelOS"`, `"EdTech Assistant"`, `"South Africa"`, `"2026-11-24"`.
 
 **TODOs:** none.
 
@@ -310,7 +314,9 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 |---|---|
 | §5 deferred cleanup / dual GitHub identities | Excluded from S3 and S4 by explicit note |
 | §5 shipped T10 shadcn/lucide and T11 badge icons | Style Guide notes brand-token mapping; badge and button only, Lucide in filter controls plus conceptual technology badges |
+| §5 Straina attribution correction | S2 role and highlights closed in T13; S3 intro closes the same claim in T15 |
 | §6 IA — four routes + 404 | S1–S5 |
+| §6 About intro — approved first-person note and role line | S3 heading and three approved paragraphs; toolkit stays icon and label |
 | §6 Contact links — email, LinkedIn, GitHub and current work | S4 link cards with exact strings and new-tab cues |
 | §6 header behaviour | Style Guide SiteHeader; repeated in every screen prompt |
 | §7.1 breakpoints, typography, radius | Style Guide; desktop + mobile frames in every prompt |
@@ -325,13 +331,13 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 
 **TODO scan:** the StokvelOS screenshot slots are filled with real screens. Straina and EdTech Assistant screenshot slots remain intentionally deferred until the user supplies real files. No PRD data is missing; no PRD update is required for these slots.
 
-**Change log:** v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
+**Change log:** v1.7 — 28 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
 
 ## 10. Shipped record
 
 The canonical PR table is in [`docs/PRD.md` §13](../PRD.md#13-shipped-record). It is the single source for PR scope and merge results; do not duplicate it here.
 
-Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the 12px radius contract and the single nav-pill exception match the implementation. The T14 Contact link cards are pending PR.
+Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the 12px radius contract and the single nav-pill exception match the implementation. The T15 About intro is pending PR.
 
 ---
 Related: [`../PRD.md`](../PRD.md) · [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) · [[Home]]
