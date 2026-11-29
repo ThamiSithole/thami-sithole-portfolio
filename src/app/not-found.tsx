@@ -12,11 +12,10 @@ export default function NotFound() {
     <section className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
       <div>
         <h1 className="text-fluid-lg font-extrabold tracking-tight text-text">
-          This page took a different route.
+          This page is not available.
         </h1>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-          The address may have moved or never existed. Head back to the start or look through the
-          work instead.
+          The address may have moved or never existed. Return home or look through the work instead.
         </p>
         <div className="mt-9 flex flex-wrap items-center gap-6">
           <Link href="/projects" className="hero-primary-cta tap-target">
