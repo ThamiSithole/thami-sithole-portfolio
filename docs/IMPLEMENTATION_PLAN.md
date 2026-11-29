@@ -1,10 +1,10 @@
 # Implementation Plan — Thami Sithole Portfolio (responsive + build + craft)
 
-**Status:** Companion to `docs/PRD.md` v1.9 · **Version:** v1.8 · **Date:** 2026-11-28
+**Status:** Companion to `docs/PRD.md` v1.10 · **Version:** v1.9 · **Date:** 2026-11-29
 **Source of truth for requirements:** [`docs/PRD.md`](./PRD.md)  
 **Target folder:** `/home/kayron1/Work/thami-sithole-portfolio`
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #27. The current versions are in review on `feat/about-intro`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #28. The current versions are in review on `feat/footer-links`. Per-project content corrections stay in the user-led backlog.
 > **Doc parity rule:** any scope change in this file must be mirrored in `PRD.md` and `docs/designs/stitch-prompts.md`, and vice versa. Section 10 maps every PRD section to a task so there are no uncovered requirements.
 
 ---
@@ -14,14 +14,14 @@
 | Field | Value |
 | --- | --- |
 | App name | Thami Sithole Portfolio |
-| Built from PRD version | v1.9 |
-| Screen designs | `docs/designs/stitch-prompts.md` v1.7 (S1–S5). No Stitch project URL yet. |
-| Plan version | v1.8 (T15 About intro, PRD v1.9 parity) |
+| Built from PRD version | v1.10 |
+| Screen designs | `docs/designs/stitch-prompts.md` v1.8 (S1–S5). No Stitch project URL yet. |
+| Plan version | v1.9 (T16 Footer links, PRD v1.10 parity) |
 | Repository | https://github.com/ThamiSithole/thami-sithole-portfolio |
 | Local path | `/home/kayron1/Work/thami-sithole-portfolio` (tracked Git checkout on `main`) |
 | Asset tooling | Higgsfield CLI 1.2.3 at `~/.local/bin/higgsfield` (authenticated, workspace selected, CLI generation blocked on trial); Higgsfield MCP connected and used for the full brand kit. |
-| Status | Shipped: T0 to T14 complete, full brand kit generated via MCP, PRs #12 to #27 merged. T15 is in progress on `feat/about-intro`. Remaining content corrections stay in the user-led backlog. |
-| Last updated | 28 Nov 2026 |
+| Status | Shipped: T0 to T15 complete, full brand kit generated via MCP, PRs #12 to #28 merged. T16 is in progress on `feat/footer-links`. Remaining content corrections stay in the user-led backlog. |
+| Last updated | 29 Nov 2026 |
 
 ---
 
@@ -30,8 +30,8 @@
 Before writing any code:
 
 1. Read this whole file from top to bottom.
-2. Read `docs/PRD.md` v1.9.
-3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.7 (S1–S5), especially the Style Guide and craft gates.
+2. Read `docs/PRD.md` v1.10.
+3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.8 (S1–S5), especially the Style Guide and craft gates.
 4. Check Section 10. If a PRD requirement has no task, or this file contradicts the PRD or prompts, stop and ask the human. Do not guess.
 5. Check the stack and local constraints in Sections 3–4 (Node 26, npm, browser tooling, tracked Git history, CLI auth).
 6. Start at **T0 only**. When that task's **Verify** step passes, stop and wait for the human to say "continue". Do not batch tasks unless explicitly allowed.
@@ -235,6 +235,14 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 **Acceptance:** the approved note is used verbatim; no unverifiable Straina ownership claim remains on `/about`; no new dependency, route, nav, palette or font change; no change to Home, Projects, Contact, Footer or 404; no em/en-dashes in visible copy; no horizontal overflow at 320px.
 **Verify:** `npm run check`, six-width browser pass on `/about`, keyboard pass over the GitHub and projects links, plus two-axis review.
 
+**Result (2026-11-29):** shipped as PR #28. CI `check` passed, the approved heading and three paragraphs matched exactly at six widths, all nine toolkit icon-and-label chips were intact, and no horizontal overflow appeared.
+
+### T16 — Footer email and LinkedIn links
+**Files:** `src/components/SiteFooter.tsx`, `docs/PRD.md`, `docs/designs/stitch-prompts.md`, this plan.
+**Decision:** the shared `SiteFooter` gains `"Get in touch"` with `mailto:Thamironeo.sithole@gmail.com` and `"Open LinkedIn"` with `https://www.linkedin.com/in/thami-sithole-71566b143/`, placed after `"Contact"` and before the existing `"Open GitHub"` link. No CTA label changes or second profile switcher.
+**Acceptance:** the exact email and LinkedIn destinations match `/contact`; the four existing footer labels stay unchanged; the LinkedIn link announces the new tab to screen readers; no new dependency, route, palette or font change; no horizontal overflow at 320px on any route.
+**Verify:** `npm run check`, six-width browser pass on `/`, 320px pass on `/about`, `/projects`, `/contact` and `/not-found`, keyboard pass over all six footer links, and two-axis review.
+
 ---
 
 ## 8. Risks and mitigations
@@ -257,7 +265,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 - Mobile nav and project filter work with mouse, touch and keyboard.
 - All 11 strong projects render from one content file; the featured three appear first.
 - Craft gates pass: one accent, generated assets and icons, one signature motion effect with reduced-motion fallback, no em/en-dashes, one CTA label per intent, one 12px radius scale with the fixed nav pill as sole exception, declared mobile collapse.
-- T10 shadcn `badge`/`button`, mapped tokens, brand Toolkit SVGs and the Lucide filter check are shipped; T11 adds Lucide only for conceptual project technology badges; T12 adds the AI-augmented role line and the `"Open LinkedIn"` CTA on Home only; T13 adds captioned StokvelOS screen evidence and corrects the Straina role on Projects only; T14 adds email and LinkedIn cards on Contact only; T15 adds the approved first-person intro and closes the Straina claim on About only.
+- T10 shadcn `badge`/`button`, mapped tokens, brand Toolkit SVGs and the Lucide filter check are shipped; T11 adds Lucide only for conceptual project technology badges; T12 adds the AI-augmented role line and the `"Open LinkedIn"` CTA on Home only; T13 adds captioned StokvelOS screen evidence and corrects the Straina role on Projects only; T14 adds email and LinkedIn cards on Contact only; T15 adds the approved first-person intro and closes the Straina claim on About only; T16 adds email and LinkedIn links to the shared footer.
 - No secrets/`.env` in the repo; all three docs are approved and tracked on `main`.
 
 ---
@@ -275,6 +283,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 | §5 in-scope craft refresh | T2, T4, T5, T7, T8, T9, T12 | Palette, fonts, icons, assets, motion, CTA copy |
 | §5 design-system decision | T10 | Shipped post-launch, mirrored in PRD §5, prompts Style Guide and Modals |
 | §6 IA — four routes, header behaviour, home, projects, about, contact, footer, 404 | T3, T6, T7, T8 | Footer dual-GitHub links remain deferred |
+| §6 Footer links — email and LinkedIn beside key links | T16 | Exact destinations match `/contact`; existing labels and header unchanged |
 | §6 Home positioning — AI-augmented role line, LinkedIn CTA, personal principles | T12 | Home only; About framing was updated later in T15 |
 | §6 About intro — approved first-person note and role line | T15 | Exact user-approved wording; toolkit chips stay icon and label |
 | §6 Contact links — email, LinkedIn, GitHub and current work | T14 | Exact strings; CTA labels unchanged; dual-GitHub identities stay deferred |
@@ -290,7 +299,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 | §11 Open decisions — `/skills`, labels, PRD visibility, T10 | Section 9 + PRD §11 | CTA labels closed in v1.3 and amended in v1.6; others left open intentionally |
 | §13 shipped record | §12 | PR history and verification anchors |
 
-**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T14 are shipped with identical scope in all three documents; T15 is tracked here, in PRD §6 and in the Stitch S3 prompt.
+**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T15 are shipped with identical scope in all three documents; T16 is tracked here, in PRD §6 and in the shared `SiteFooter` prompt.
 
 ---
 
