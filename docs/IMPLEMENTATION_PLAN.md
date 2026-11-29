@@ -1,10 +1,10 @@
 # Implementation Plan — Thami Sithole Portfolio (responsive + build + craft)
 
-**Status:** Companion to `docs/PRD.md` v1.10 · **Version:** v1.9 · **Date:** 2026-11-29
+**Status:** Companion to `docs/PRD.md` v1.11 · **Version:** v1.10 · **Date:** 2026-11-29
 **Source of truth for requirements:** [`docs/PRD.md`](./PRD.md)  
 **Target folder:** `/home/kayron1/Work/thami-sithole-portfolio`
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #28. The current versions are in review on `feat/footer-links`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #29. The current versions are in review on `feat/not-found-copy`. Per-project content corrections stay in the user-led backlog.
 > **Doc parity rule:** any scope change in this file must be mirrored in `PRD.md` and `docs/designs/stitch-prompts.md`, and vice versa. Section 10 maps every PRD section to a task so there are no uncovered requirements.
 
 ---
@@ -14,13 +14,13 @@
 | Field | Value |
 | --- | --- |
 | App name | Thami Sithole Portfolio |
-| Built from PRD version | v1.10 |
-| Screen designs | `docs/designs/stitch-prompts.md` v1.8 (S1–S5). No Stitch project URL yet. |
-| Plan version | v1.9 (T16 Footer links, PRD v1.10 parity) |
+| Built from PRD version | v1.11 |
+| Screen designs | `docs/designs/stitch-prompts.md` v1.9 (S1–S5). No Stitch project URL yet. |
+| Plan version | v1.10 (T17 404 copy, PRD v1.11 parity) |
 | Repository | https://github.com/ThamiSithole/thami-sithole-portfolio |
 | Local path | `/home/kayron1/Work/thami-sithole-portfolio` (tracked Git checkout on `main`) |
 | Asset tooling | Higgsfield CLI 1.2.3 at `~/.local/bin/higgsfield` (authenticated, workspace selected, CLI generation blocked on trial); Higgsfield MCP connected and used for the full brand kit. |
-| Status | Shipped: T0 to T15 complete, full brand kit generated via MCP, PRs #12 to #28 merged. T16 is in progress on `feat/footer-links`. Remaining content corrections stay in the user-led backlog. |
+| Status | Shipped: T0 to T16 complete, full brand kit generated via MCP, PRs #12 to #29 merged. T17 is in progress on `feat/not-found-copy`. Remaining content corrections stay in the user-led backlog. |
 | Last updated | 29 Nov 2026 |
 
 ---
@@ -30,8 +30,8 @@
 Before writing any code:
 
 1. Read this whole file from top to bottom.
-2. Read `docs/PRD.md` v1.10.
-3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.8 (S1–S5), especially the Style Guide and craft gates.
+2. Read `docs/PRD.md` v1.11.
+3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.9 (S1–S5), especially the Style Guide and craft gates.
 4. Check Section 10. If a PRD requirement has no task, or this file contradicts the PRD or prompts, stop and ask the human. Do not guess.
 5. Check the stack and local constraints in Sections 3–4 (Node 26, npm, browser tooling, tracked Git history, CLI auth).
 6. Start at **T0 only**. When that task's **Verify** step passes, stop and wait for the human to say "continue". Do not batch tasks unless explicitly allowed.
@@ -243,6 +243,15 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 **Acceptance:** the exact email and LinkedIn destinations match `/contact`; the four existing footer labels stay unchanged; the LinkedIn link announces the new tab to screen readers; no new dependency, route, palette or font change; no horizontal overflow at 320px on any route.
 **Verify:** `npm run check`, six-width browser pass on `/`, 320px pass on `/about`, `/projects`, `/contact` and `/not-found`, keyboard pass over all six footer links, and two-axis review.
 
+**Result (2026-11-29):** shipped as PR #29. CI `check` passed, the exact destinations and six labels were confirmed at six widths on `/` and at 320px on every route, and all footer links were keyboard-focusable.
+
+### T17 — 404 copy
+
+**Files:** `src/app/not-found.tsx`, `docs/PRD.md`, `docs/designs/stitch-prompts.md`, this plan.
+**Decision:** `/not-found` replaces the playful heading and explanation with `"This page is not available."` and `"The address may have moved or never existed. Return home or look through the work instead."` The generated artwork, `"View projects"` and `"Home"` links, shared header and footer stay unchanged.
+**Acceptance:** the exact copy is used; no new route, dependency, palette or font change; no change to Home, About, Projects, Contact or Footer; no em/en-dashes in visible copy; no horizontal overflow at 320px.
+**Verify:** `npm run check`, six-width browser pass on `/not-found`, keyboard pass over both CTA links, and two-axis review.
+
 ---
 
 ## 8. Risks and mitigations
@@ -265,7 +274,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 - Mobile nav and project filter work with mouse, touch and keyboard.
 - All 11 strong projects render from one content file; the featured three appear first.
 - Craft gates pass: one accent, generated assets and icons, one signature motion effect with reduced-motion fallback, no em/en-dashes, one CTA label per intent, one 12px radius scale with the fixed nav pill as sole exception, declared mobile collapse.
-- T10 shadcn `badge`/`button`, mapped tokens, brand Toolkit SVGs and the Lucide filter check are shipped; T11 adds Lucide only for conceptual project technology badges; T12 adds the AI-augmented role line and the `"Open LinkedIn"` CTA on Home only; T13 adds captioned StokvelOS screen evidence and corrects the Straina role on Projects only; T14 adds email and LinkedIn cards on Contact only; T15 adds the approved first-person intro and closes the Straina claim on About only; T16 adds email and LinkedIn links to the shared footer.
+- T10 shadcn `badge`/`button`, mapped tokens, brand Toolkit SVGs and the Lucide filter check are shipped; T11 adds Lucide only for conceptual project technology badges; T12 adds the AI-augmented role line and the `"Open LinkedIn"` CTA on Home only; T13 adds captioned StokvelOS screen evidence and corrects the Straina role on Projects only; T14 adds email and LinkedIn cards on Contact only; T15 adds the approved first-person intro and closes the Straina claim on About only; T16 adds email and LinkedIn links to the shared footer; T17 tightens the 404 copy without adding a new action.
 - No secrets/`.env` in the repo; all three docs are approved and tracked on `main`.
 
 ---
@@ -284,6 +293,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 | §5 design-system decision | T10 | Shipped post-launch, mirrored in PRD §5, prompts Style Guide and Modals |
 | §6 IA — four routes, header behaviour, home, projects, about, contact, footer, 404 | T3, T6, T7, T8 | Footer dual-GitHub links remain deferred |
 | §6 Footer links — email and LinkedIn beside key links | T16 | Exact destinations match `/contact`; existing labels and header unchanged |
+| §6 404 copy — plain heading and short explanation | T17 | Exact copy; artwork, header, footer and both CTA labels unchanged |
 | §6 Home positioning — AI-augmented role line, LinkedIn CTA, personal principles | T12 | Home only; About framing was updated later in T15 |
 | §6 About intro — approved first-person note and role line | T15 | Exact user-approved wording; toolkit chips stay icon and label |
 | §6 Contact links — email, LinkedIn, GitHub and current work | T14 | Exact strings; CTA labels unchanged; dual-GitHub identities stay deferred |
@@ -299,7 +309,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 | §11 Open decisions — `/skills`, labels, PRD visibility, T10 | Section 9 + PRD §11 | CTA labels closed in v1.3 and amended in v1.6; others left open intentionally |
 | §13 shipped record | §12 | PR history and verification anchors |
 
-**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T15 are shipped with identical scope in all three documents; T16 is tracked here, in PRD §6 and in the shared `SiteFooter` prompt.
+**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T16 are shipped with identical scope in all three documents; T17 is tracked here, in PRD §6 and in the S5 prompt.
 
 ---
 

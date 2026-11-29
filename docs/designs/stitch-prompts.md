@@ -1,10 +1,10 @@
 # Stitch Prompts — Thami Sithole Portfolio
 
-**Version:** v1.8 · **Date:** 2026-11-29
-**Source:** [`../PRD.md`](../PRD.md) v1.10 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.9
+**Version:** v1.9 · **Date:** 2026-11-29
+**Source:** [`../PRD.md`](../PRD.md) v1.11 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.10
 **Method:** higgsfield-websites craft rules applied as a refinement lens. The build stack stays Next.js 15 + Vercel as locked in the PRD and plan.
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #28. The current versions are in review on `feat/footer-links`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #29. The current versions are in review on `feat/not-found-copy`. Per-project content corrections stay in the user-led backlog.
 
 ## Prompt conventions
 
@@ -261,25 +261,27 @@ Design screen "S4" for my responsive web portfolio at **1440 × 900 desktop** an
 
 Design screen "S5" for my responsive web portfolio at **1440 × 900 desktop** and **375 × 812 mobile**. Reuse the style guide and shared components exactly. Keep the header and footer identical to my other screens. Include every element in the order listed. Use the exact labels in quotation marks. Design the Normal state first, then one extra frame for each other state. Do not invent features, buttons, screens or text.
 
-**Spec (PRD §6):** Simple, on-brand not-found page with a link home. Primary action: return home. Keep only the heading and the Home link plus shared header, generated 404 artwork and footer.
+**Spec (PRD §6):** Simple, on-brand not-found page with a plain heading, a short explanation, generated artwork and two existing links. Primary action: return to the work through `"View projects"`, with `"Home"` as the secondary route back. Keep the shared header and footer identical to other screens.
 
 **Layout (Normal):**
 
 - `SiteHeader` unchanged, with no active nav item.
 - Generated state artwork `public/assets/404-art.png`, a single quiet composition in the brand palette.
-- Centred heading `"404"` with an inline underlined link `"Home"` to `/`.
+- Heading `"This page is not available."`.
+- Explanation `"The address may have moved or never existed. Return home or look through the work instead."`.
+- CTA row with `"View projects"` to `/projects` and `"Home"` to `/`. No new label or third action.
 - `SiteFooter`.
 
 **States (PRD §7 / §10):**
 
-- Normal: centred content in the shared container and card styling.
+- Normal: content in the shared container and card styling, stacking artwork below the copy below 1024px.
 - Empty: N/A — no content collection.
 - Loading: N/A — static route.
 - Error: N/A — this is the not-found route itself.
 - Offline: N/A — static content.
 - Success: N/A — view-only page.
 
-**Sample content:** `"Thami Sithole"`, `"South Africa"`.
+**Sample content:** `"Thami Sithole"`, `"This page is not available."`, `"View projects"`, `"Home"`, `"South Africa"`.
 
 **TODOs:** none.
 
@@ -319,6 +321,7 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 | §6 About intro — approved first-person note and role line | S3 heading and three approved paragraphs; toolkit stays icon and label |
 | §6 Contact links — email, LinkedIn, GitHub and current work | S4 link cards with exact strings and new-tab cues |
 | §6 Footer links — email and LinkedIn beside key links | Style Guide `SiteFooter` with exact destinations and new-tab cue |
+| §6 404 copy — plain heading and short explanation | S5 exact heading, explanation and unchanged CTA labels |
 | §6 header behaviour | Style Guide SiteHeader; repeated in every screen prompt |
 | §7.1 breakpoints, typography, radius | Style Guide; desktop + mobile frames in every prompt |
 | §7.2 cards, badges, filters, featured order | Style Guide components; S2, S1 |
@@ -332,13 +335,13 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 
 **TODO scan:** the StokvelOS screenshot slots are filled with real screens. Straina and EdTech Assistant screenshot slots remain intentionally deferred until the user supplies real files. No PRD data is missing; no PRD update is required for these slots.
 
-**Change log:** v1.8 — 29 Nov 2026: shared `SiteFooter` gains email and LinkedIn links with exact destinations, existing labels unchanged, PRD v1.10 / plan v1.9 parity. v1.7 — 29 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
+**Change log:** v1.9 — 29 Nov 2026: 404 heading and explanation tightened to plain copy, artwork and both CTA labels unchanged, PRD v1.11 / plan v1.10 parity. v1.8 — 29 Nov 2026: shared `SiteFooter` gains email and LinkedIn links with exact destinations, existing labels unchanged, PRD v1.10 / plan v1.9 parity. v1.7 — 29 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
 
 ## 10. Shipped record
 
 The canonical PR table is in [`docs/PRD.md` §13](../PRD.md#13-shipped-record). It is the single source for PR scope and merge results; do not duplicate it here.
 
-Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the T15 About intro, the 12px radius contract and the single nav-pill exception match the implementation. The T16 Footer links are pending PR.
+Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the T15 About intro, the T16 Footer links, the 12px radius contract and the single nav-pill exception match the implementation. The T17 404 copy is pending PR.
 
 ---
 Related: [`../PRD.md`](../PRD.md) · [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) · [[Home]]
