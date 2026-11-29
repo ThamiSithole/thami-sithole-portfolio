@@ -1,10 +1,10 @@
 # Stitch Prompts — Thami Sithole Portfolio
 
-**Version:** v1.9 · **Date:** 2026-11-29
-**Source:** [`../PRD.md`](../PRD.md) v1.11 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.10
+**Version:** v1.10 · **Date:** 2026-11-29
+**Source:** [`../PRD.md`](../PRD.md) v1.12 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.11
 **Method:** higgsfield-websites craft rules applied as a refinement lens. The build stack stays Next.js 15 + Vercel as locked in the PRD and plan.
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #29. The current versions are in review on `feat/not-found-copy`. Per-project content corrections stay in the user-led backlog.
+> Every version through PR #30 was approved, tracked and shipped on `main`. No slice is in review. Per-project content corrections stay in the user-led backlog.
 
 ## Prompt conventions
 
@@ -335,13 +335,13 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 
 **TODO scan:** the StokvelOS screenshot slots are filled with real screens. Straina and EdTech Assistant screenshot slots remain intentionally deferred until the user supplies real files. No PRD data is missing; no PRD update is required for these slots.
 
-**Change log:** v1.9 — 29 Nov 2026: 404 heading and explanation tightened to plain copy, artwork and both CTA labels unchanged, PRD v1.11 / plan v1.10 parity. v1.8 — 29 Nov 2026: shared `SiteFooter` gains email and LinkedIn links with exact destinations, existing labels unchanged, PRD v1.10 / plan v1.9 parity. v1.7 — 29 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
+**Change log:** v1.10 — 29 Nov 2026: final close-out marks every slice shipped through PR #30 and records v1.12 / v1.11 parity. v1.9 — 29 Nov 2026: 404 heading and explanation tightened to plain copy, artwork and both CTA labels unchanged, PRD v1.11 / plan v1.10 parity. v1.8 — 29 Nov 2026: shared `SiteFooter` gains email and LinkedIn links with exact destinations, existing labels unchanged, PRD v1.10 / plan v1.9 parity. v1.7 — 29 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
 
 ## 10. Shipped record
 
 The canonical PR table is in [`docs/PRD.md` §13](../PRD.md#13-shipped-record). It is the single source for PR scope and merge results; do not duplicate it here.
 
-Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the T15 About intro, the T16 Footer links, the 12px radius contract and the single nav-pill exception match the implementation. The T17 404 copy is pending PR.
+Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the T15 About intro, the T16 Footer links, the T17 404 copy, the 12px radius contract and the single nav-pill exception match the implementation. No slice is pending.
 
 ---
 Related: [`../PRD.md`](../PRD.md) · [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) · [[Home]]

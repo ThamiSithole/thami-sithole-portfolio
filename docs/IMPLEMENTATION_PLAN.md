@@ -1,10 +1,10 @@
 # Implementation Plan — Thami Sithole Portfolio (responsive + build + craft)
 
-**Status:** Companion to `docs/PRD.md` v1.11 · **Version:** v1.10 · **Date:** 2026-11-29
+**Status:** Companion to `docs/PRD.md` v1.12 · **Version:** v1.11 · **Date:** 2026-11-29
 **Source of truth for requirements:** [`docs/PRD.md`](./PRD.md)  
 **Target folder:** `/home/kayron1/Work/thami-sithole-portfolio`
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #29. The current versions are in review on `feat/not-found-copy`. Per-project content corrections stay in the user-led backlog.
+> Every version through PR #30 was approved, tracked and shipped on `main`. No slice is in review. Per-project content corrections stay in the user-led backlog.
 > **Doc parity rule:** any scope change in this file must be mirrored in `PRD.md` and `docs/designs/stitch-prompts.md`, and vice versa. Section 10 maps every PRD section to a task so there are no uncovered requirements.
 
 ---
@@ -14,13 +14,13 @@
 | Field | Value |
 | --- | --- |
 | App name | Thami Sithole Portfolio |
-| Built from PRD version | v1.11 |
-| Screen designs | `docs/designs/stitch-prompts.md` v1.9 (S1–S5). No Stitch project URL yet. |
-| Plan version | v1.10 (T17 404 copy, PRD v1.11 parity) |
+| Built from PRD version | v1.12 |
+| Screen designs | `docs/designs/stitch-prompts.md` v1.10 (S1–S5). No Stitch project URL yet. |
+| Plan version | v1.11 (final close-out, PRD v1.12 parity) |
 | Repository | https://github.com/ThamiSithole/thami-sithole-portfolio |
 | Local path | `/home/kayron1/Work/thami-sithole-portfolio` (tracked Git checkout on `main`) |
 | Asset tooling | Higgsfield CLI 1.2.3 at `~/.local/bin/higgsfield` (authenticated, workspace selected, CLI generation blocked on trial); Higgsfield MCP connected and used for the full brand kit. |
-| Status | Shipped: T0 to T16 complete, full brand kit generated via MCP, PRs #12 to #29 merged. T17 is in progress on `feat/not-found-copy`. Remaining content corrections stay in the user-led backlog. |
+| Status | Shipped: T0 to T17 complete, full brand kit generated via MCP, PRs #12 to #30 merged. No slice is in progress. Remaining content corrections stay in the user-led backlog. |
 | Last updated | 29 Nov 2026 |
 
 ---
@@ -30,8 +30,8 @@
 Before writing any code:
 
 1. Read this whole file from top to bottom.
-2. Read `docs/PRD.md` v1.11.
-3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.9 (S1–S5), especially the Style Guide and craft gates.
+2. Read `docs/PRD.md` v1.12.
+3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.10 (S1–S5), especially the Style Guide and craft gates.
 4. Check Section 10. If a PRD requirement has no task, or this file contradicts the PRD or prompts, stop and ask the human. Do not guess.
 5. Check the stack and local constraints in Sections 3–4 (Node 26, npm, browser tooling, tracked Git history, CLI auth).
 6. Start at **T0 only**. When that task's **Verify** step passes, stop and wait for the human to say "continue". Do not batch tasks unless explicitly allowed.
@@ -252,6 +252,8 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 **Acceptance:** the exact copy is used; no new route, dependency, palette or font change; no change to Home, About, Projects, Contact or Footer; no em/en-dashes in visible copy; no horizontal overflow at 320px.
 **Verify:** `npm run check`, six-width browser pass on `/not-found`, keyboard pass over both CTA links, and two-axis review.
 
+**Result (2026-11-29):** shipped as PR #30. CI `check` passed, exact heading and explanation were confirmed at six widths with no overflow, both CTA links were keyboard-focusable, and the artwork loaded at every width.
+
 ---
 
 ## 8. Risks and mitigations
@@ -309,7 +311,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 | §11 Open decisions — `/skills`, labels, PRD visibility, T10 | Section 9 + PRD §11 | CTA labels closed in v1.3 and amended in v1.6; others left open intentionally |
 | §13 shipped record | §12 | PR history and verification anchors |
 
-**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T16 are shipped with identical scope in all three documents; T17 is tracked here, in PRD §6 and in the S5 prompt.
+**Gap check:** every PRD requirement maps to at least one task with an acceptance criterion. Every task maps back to a PRD section. T10 to T17 are shipped with identical scope in all three documents; no slice is pending.
 
 ---
 
