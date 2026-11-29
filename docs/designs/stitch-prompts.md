@@ -1,10 +1,10 @@
 # Stitch Prompts — Thami Sithole Portfolio
 
-**Version:** v1.7 · **Date:** 2026-11-28
-**Source:** [`../PRD.md`](../PRD.md) v1.9 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.8
+**Version:** v1.8 · **Date:** 2026-11-29
+**Source:** [`../PRD.md`](../PRD.md) v1.10 and [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) v1.9
 **Method:** higgsfield-websites craft rules applied as a refinement lens. The build stack stays Next.js 15 + Vercel as locked in the PRD and plan.
 
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #27. The current versions are in review on `feat/about-intro`. Per-project content corrections stay in the user-led backlog.
+> Prior versions of these docs were approved, tracked and shipped on `main` through PR #28. The current versions are in review on `feat/footer-links`. Per-project content corrections stay in the user-led backlog.
 
 ## Prompt conventions
 
@@ -85,7 +85,7 @@ Background treatment: slate base with a very subtle warm paper grain plate from 
 ### Shared components — show each variant side by side with its label
 
 1. **SiteHeader** — variants: `desktop`, `mobile-closed`, `mobile-open`, `active-link`. Fixed at `top-3` with full-width gutters and a horizontally centred glass pill: `ink/70`, blur, one 1px `line/70` outline, rounded-full pill, no filled bar. Nav links and toggle keep the 12px control radius. Generated monogram mark `"TS"`, name `"Thami Sithole"`, subtitle `"Software engineer"`, nav labels `"Home"`, `"About"`, `"Projects"`, `"Contact"`. Active link uses `accent/15` background and `accent` text. Nav is one line at desktop, height at most 80px. Mobile collapse declared explicitly: below 640px the links hide and the toggle shows; `mobile-open` puts a 12px-radius glass dropdown below the pill with the same labels, preserving `aria-expanded`/`aria-controls`, Escape close, route-change close and focus return.
-2. **SiteFooter** — variants: `desktop-row`, `mobile-stacked`. Name `"Thami Sithole"`, tagline `"Building software that is useful, testable and clear to use."`, links `"About"`, `"Projects"`, `"Contact"`, `"Open GitHub"`. Mobile collapse: below 640px links stack under the name.
+2. **SiteFooter** — variants: `desktop-row`, `mobile-stacked`. Name `"Thami Sithole"`, tagline `"Building software that is useful, testable and clear to use."`, links `"About"`, `"Projects"`, `"Contact"`, `"Get in touch"`, `"Open LinkedIn"`, `"Open GitHub"`. `"Get in touch"` uses `mailto:Thamironeo.sithole@gmail.com`; `"Open LinkedIn"` uses `https://www.linkedin.com/in/thami-sithole-71566b143/` and carries a screen-reader-only new-tab cue. T16 adds the last two links without changing existing labels. Mobile collapse: below 640px links wrap under the name with no horizontal scroll.
 3. **ProjectCard** — variants: `featured`, `compact`, `with-proof-links`, `with-screenshot-slot`. Fields in order: eyebrow, status badge, category labels, name, summary, optional screenshot slot, `Problem`, `Role`, highlights (dot bullets), shadcn icon-and-label technology badges, link row. The screenshot slot is optional; StokvelOS fills it with the real organiser home screen from `public/assets/screenshots/stokvelos-home.webp` and supplies a project-specific `screenshotAlt`. Published screenshots use 1200x887 crops. Straina and EdTech Assistant stay empty until real files arrive. Each card is its own component instance, not a shared card utility class.
 4. **StatusBadge** — variants: `"Live · team capstone"`, `"Phase 2 complete · preparing for Vercel deployment"`, `"Product specification approved · build in progress"`. Muted text, hairline border, no filled background, one accent dot for the active status.
 5. **Technology badge / Toolkit badge (shadcn `Badge`) and category tag (plain span)** — technology variants: `default`, `stack`; 12px radius, 1px `line` border, 12px semibold JetBrains Mono text, faint accent tint for `stack`. Each technology and toolkit badge pairs the visible label with a decorative icon: a local brand SVG for brand-backed labels, or a same-palette lucide glyph for conceptual labels without a brand mark. Both icon kinds are hidden from screen readers. Category tags use the same 12px tag treatment (border, radius, tint and font) but are plain spans, not shadcn `Badge`; the component 4 status badge stays unchanged.
@@ -318,6 +318,7 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 | §6 IA — four routes + 404 | S1–S5 |
 | §6 About intro — approved first-person note and role line | S3 heading and three approved paragraphs; toolkit stays icon and label |
 | §6 Contact links — email, LinkedIn, GitHub and current work | S4 link cards with exact strings and new-tab cues |
+| §6 Footer links — email and LinkedIn beside key links | Style Guide `SiteFooter` with exact destinations and new-tab cue |
 | §6 header behaviour | Style Guide SiteHeader; repeated in every screen prompt |
 | §7.1 breakpoints, typography, radius | Style Guide; desktop + mobile frames in every prompt |
 | §7.2 cards, badges, filters, featured order | Style Guide components; S2, S1 |
@@ -331,13 +332,13 @@ No modals are specified in PRD §6 or §7. None are designed in this pass. Do no
 
 **TODO scan:** the StokvelOS screenshot slots are filled with real screens. Straina and EdTech Assistant screenshot slots remain intentionally deferred until the user supplies real files. No PRD data is missing; no PRD update is required for these slots.
 
-**Change log:** v1.7 — 28 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
+**Change log:** v1.8 — 29 Nov 2026: shared `SiteFooter` gains email and LinkedIn links with exact destinations, existing labels unchanged, PRD v1.10 / plan v1.9 parity. v1.7 — 29 Nov 2026: About AI-augmented heading and approved first-person intro, Straina ownership claim removed from S3, toolkit chips unchanged, PRD v1.9 / plan v1.8 parity. v1.6 — 28 Nov 2026: Contact email and LinkedIn cards with exact strings, email as the primary channel, screen-reader new-tab cues, unchanged CTA labels, PRD v1.8 / plan v1.7 parity. v1.5 — 28 Nov 2026: Projects Evidence section with real captioned StokvelOS screens, rewritten explorer count and empty copy, corrected Straina role on `/projects`, PRD v1.7 / plan v1.6 parity. v1.4 — 28 Nov 2026: Home AI-augmented role line, `"Open LinkedIn"` hero CTA and rewritten principle notes, PRD v1.6 / plan v1.5 parity. v1.3 — 28 Nov 2026: icon-and-label technology badges, shared stack icon registry, PRD v1.5 / plan v1.4 parity. v1.2 — final close-out 26 Nov 2026: shipped status, PRD v1.4 / plan v1.3 parity, shadcn technology badges, sole nav-pill radius exception and PR record. v1.1 — higgsfield-websites craft lens applied: single-accent slate palette, Satoshi + JetBrains Mono, generated icon and asset kit, bespoke CTA garments, eyebrow ration, no em/en-dashes, mount-safe B2 hero motion, explicit mobile collapse, craft gate checklist, and mirrored PRD v1.3 / plan v1.2. Asset status amended 25 Nov 2026: full generated kit slotted in through Higgsfield MCP.
 
 ## 10. Shipped record
 
 The canonical PR table is in [`docs/PRD.md` §13](../PRD.md#13-shipped-record). It is the single source for PR scope and merge results; do not duplicate it here.
 
-Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the 12px radius contract and the single nav-pill exception match the implementation. The T15 About intro is pending PR.
+Screens S1 to S5 are the shipped design source. Asset slots, T10 and T11 icon zones, the T12 Home CTA row and role line, the T13 Evidence figure, the T14 Contact link cards, the T15 About intro, the 12px radius contract and the single nav-pill exception match the implementation. The T16 Footer links are pending PR.
 
 ---
 Related: [`../PRD.md`](../PRD.md) · [`../IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md) · [[Home]]
