@@ -1,11 +1,11 @@
-# PRD — Thami Sithole Portfolio (v1.11)
+# PRD — Thami Sithole Portfolio (v1.12)
 
-**Status:** v1.10 shipped as PR #29, v1.11 in review · **Owner:** Thami Sithole · **Date:** 2026-11-29 · **Supersedes:** v1.10
-**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.10
+**Status:** v1.11 shipped as PR #30, v1.12 close-out · **Owner:** Thami Sithole · **Date:** 2026-11-29 · **Supersedes:** v1.11
+**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.11
 
 > **Scope reset:** this pass is about a fully responsive, functional, reliably building portfolio. All strong projects are in scope as content. Per-project accuracy fixes are a later backlog item, not a blocker.  
 > **Craft refresh (v1.3):** the higgsfield-websites design recipe now applies to the Stitch prompts. This changes the palette, type pairing, icon set, motion and CTA copy, and adds generated visual assets. These are in scope and mirrored in the plan.  
-> Prior versions of these docs were approved, tracked and shipped on `main` through PR #29. The current versions are in review on `feat/not-found-copy`. Per-project content corrections stay in the user-led backlog.
+> Every version through PR #30 was approved, tracked and shipped on `main`. No slice is in review. Per-project content corrections stay in the user-led backlog.
 > **Doc parity rule:** any scope change here must be mirrored in the implementation plan, and vice versa.
 
 ## 1. Vision
@@ -256,7 +256,7 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 
 - The 404 heading now reads `"This page is not available."` and the explanation reads `"The address may have moved or never existed. Return home or look through the work instead."`
 - The generated artwork, `"View projects"` and `"Home"` links, shared header and footer are unchanged. No new route, dependency, palette or font change and no em/en-dashes in visible copy.
-- `npm run check`, a six-width browser pass on `/not-found`, keyboard pass over both CTA links and two-axis review are required before merge. This slice is implemented on `feat/not-found-copy`, pending PR.
+- `npm run check`, a six-width browser pass on `/not-found`, keyboard pass over both CTA links and two-axis review passed; T17 shipped as PR #30.
 
 ### LCP lab verification (2026-11-28)
 
@@ -278,7 +278,7 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 
 ## 12. Cross-document coverage
 
-The implementation plan’s section 10 contains the full PRD → task coverage map and the reverse task → PRD check. T10 to T16 are recorded as shipped in all three documents; T17 is tracked here, in the plan and in the S5 prompt. This PRD defines requirements and scope; the plan defines tasks, files, verification and risks. The Stitch prompts define screen-level design detail. None may add scope without updating the others.
+The implementation plan’s section 10 contains the full PRD → task coverage map and the reverse task → PRD check. T10 to T17 are recorded as shipped in all three documents; no slice is pending. This PRD defines requirements and scope; the plan defines tasks, files, verification and risks. The Stitch prompts define screen-level design detail. None may add scope without updating the others.
 
 ## 13. Shipped record
 
@@ -299,8 +299,9 @@ The implementation plan’s section 10 contains the full PRD → task coverage m
 | [#27](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/27) | Personalise Contact: email and LinkedIn links | merged 28 Nov 2026 |
 | [#28](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/28) | Personalise About: approved intro and accurate Straina attribution | merged 29 Nov 2026 |
 | [#29](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/29) | Personalise Footer: email and LinkedIn links | merged 29 Nov 2026 |
+| [#30](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/30) | Personalise 404: plain not-found copy | merged 29 Nov 2026 |
 
-Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. The other items stay in the user-led backlog.
+Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. All slices in this pass are shipped; the remaining content corrections stay in the user-led backlog.
 
 ---
 Related: [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) · [`docs/designs/stitch-prompts.md`](./designs/stitch-prompts.md) · [[Home]]
