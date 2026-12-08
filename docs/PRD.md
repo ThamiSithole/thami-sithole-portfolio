@@ -1,7 +1,7 @@
-# PRD — Thami Sithole Portfolio (v1.12)
+# PRD — Thami Sithole Portfolio (v1.13)
 
-**Status:** v1.11 shipped as PR #30, v1.12 close-out · **Owner:** Thami Sithole · **Date:** 2026-11-29 · **Supersedes:** v1.11
-**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.11
+**Status:** v1.12 shipped as PR #31, v1.13 Riverside evidence · **Owner:** Thami Sithole · **Date:** 2026-12-08 · **Supersedes:** v1.12
+**Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.12
 
 > **Scope reset:** this pass is about a fully responsive, functional, reliably building portfolio. All strong projects are in scope as content. Per-project accuracy fixes are a later backlog item, not a blocker.  
 > **Craft refresh (v1.3):** the higgsfield-websites design recipe now applies to the Stitch prompts. This changes the palette, type pairing, icon set, motion and CTA copy, and adds generated visual assets. These are in scope and mirrored in the plan.  
@@ -51,6 +51,8 @@ Recorded as the pre-build problem statement; shipped scope is in §10 and §13.
 
 **Closed across the site in T15 (2026-11-29):** T13 closed the `/projects` wording with verifiable feature work and PR #66 after git-history review showed the CI, deploy and release files were authored by another team member. T15 removes the stale ownership claim from the `/about` intro and its S3 prompt; About now mentions Straina only as a team build.
 
+**Riverside evidence (T18, 2026-12-08):** Riverside Community Hub now shows a real home-page preview on its project card and a real staff-dashboard screen in `Evidence`. Screens were captured from the local Riverside frontend against a disposable mocked API/session (no production data, no real user data, no secrets, no credentials in frame). Straina and EdTech Assistant screenshots remain deferred until real files exist.
+
 **In scope from v1.3 (higgsfield-websites craft lens, applied to Stitch prompts and implementation):**
 - Replace the near-black plus cyan/violet two-accent scheme with one slate base and one coral accent.
 - Replace Inter display with Satoshi for display/body and JetBrains Mono for labels, loaded locally where possible.
@@ -72,7 +74,7 @@ Keep the four existing routes: `/`, `/about`, `/projects`, `/contact`.
 
 - **Header:** fixed, horizontally centred glass pill with a 1px outline; name/logo, desktop nav links and mobile toggle sit inside it. The mobile dropdown opens in a glass panel below the pill; toggle keeps `aria-expanded`/`aria-controls`, closes on route change and Escape, and returns focus to the toggle.
 - **Home:** intro, featured projects (first three), working principles, clear "View projects" link. Hero uses the generated grade pair and one signature motion effect, with the profile card docked to its right edge on desktop, wide enough for the role line on one line and vertically centered against the primary copy, and stacked inside the card below the primary copy on smaller screens. The card shows the profile portrait and a small decorative monogram. The hero leads with an "AI-augmented software engineer" role line and a plain sentence about building AI-integrated software, and its CTA row adds "Open LinkedIn" alongside "View projects" and "Get in touch".
-- **Projects:** full project grid with category filter, status badges and shadcn technology badges with local brand or decorative lucide icons on each card.
+- **Projects:** full project grid with category filter, status badges and shadcn technology badges with local brand or decorative lucide icons on each card. Featured projects can show a real screenshot preview. The `Evidence` section shows real captioned screens from work that can be shown publicly, including StokvelOS and Riverside Community Hub.
 - **About:** background, focus areas, toolkit, GitHub links, and the same profile portrait in the intro. The intro leads with the approved first-person note and an AI-augmented software engineer role line; the toolkit stays icon and label.
 - **Contact:** email, LinkedIn, GitHub and current work links. Email is the primary contact channel. The link cards use the agreed CTA labels, with the exact strings `Thamironeo.sithole@gmail.com` and `https://www.linkedin.com/in/thami-sithole-71566b143/`. External cards carry a screen-reader new-tab cue; the dual-GitHub identity cleanup stays deferred.
 - **Footer:** repeat key links, the ThamiRoneo profile CTA and repository links where relevant. T16 adds `"Get in touch"` and `"Open LinkedIn"` beside the existing `"About"`, `"Projects"`, `"Contact"` and `"Open GitHub"` links, using the same exact email and LinkedIn URLs as `/contact`. No second profile switcher was added and no CTA label changes.
@@ -300,8 +302,10 @@ The implementation plan’s section 10 contains the full PRD → task coverage m
 | [#28](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/28) | Personalise About: approved intro and accurate Straina attribution | merged 29 Nov 2026 |
 | [#29](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/29) | Personalise Footer: email and LinkedIn links | merged 29 Nov 2026 |
 | [#30](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/30) | Personalise 404: plain not-found copy | merged 29 Nov 2026 |
+| [#31](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/31) | Final docs close-out: personalisation pass complete | merged 29 Nov 2026 |
+| [TBD](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/TBD) | Add Riverside Community Hub project screenshots and Evidence figure | pending |
 
-Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. All slices in this pass are shipped; the remaining content corrections stay in the user-led backlog.
+Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. T18 is in progress for Riverside evidence; remaining content corrections (Straina/EdTech Assistant screenshots and per-project copy fixes) stay in the user-led backlog.
 
 ---
 Related: [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) · [`docs/designs/stitch-prompts.md`](./designs/stitch-prompts.md) · [[Home]]

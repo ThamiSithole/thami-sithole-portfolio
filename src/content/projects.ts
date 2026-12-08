@@ -90,6 +90,9 @@ export const projects: Project[] = [
     githubHref: "https://github.com/ThamiRoneo/riverside-community-hub-platform",
     featured: true,
     categories: ["featured", "frontend", "backend"],
+    screenshots: ["/assets/screenshots/riverside-community-hub-home.webp"],
+    screenshotAlt:
+      "Riverside Community Hub home page showing community support, a current campaign progress card and featured programmes.",
   },
   {
     name: "Indlela MVP",
