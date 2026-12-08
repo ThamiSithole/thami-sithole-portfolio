@@ -1,6 +1,6 @@
 # PRD — Thami Sithole Portfolio (v1.13)
 
-**Status:** v1.12 shipped as PR #31, v1.13 Riverside evidence · **Owner:** Thami Sithole · **Date:** 2026-12-08 · **Supersedes:** v1.12
+**Status:** v1.14 in review · **Owner:** Thami Sithole · **Date:** 2026-12-08 · **Supersedes:** v1.13
 **Companion:** [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) v1.12
 
 > **Scope reset:** this pass is about a fully responsive, functional, reliably building portfolio. All strong projects are in scope as content. Per-project accuracy fixes are a later backlog item, not a blocker.  
@@ -153,12 +153,8 @@ type Project = {
 | 1 | **StokvelOS** | featured, capstone | Next.js 15, TS, Supabase, RLS; 59 unit + 72 DB tests; real screen evidence shipped in PR #26 | [Live](https://stokvelos-mu.vercel.app) · [Repo](https://github.com/ThamiSithole/stokvelos) |
 | 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS | [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
 | 1 | **Indlela MVP** | mobile | Expo, TS, Supabase migrations/RLS/Storage, Maestro | [Repo](https://github.com/ThamiRoneo/indlela-mvp) |
-| 1 | **TaskForge API** | backend | Node, Express, REST CRUD, centralized errors | [Repo](https://github.com/ThamiRoneo/taskforge-api) |
 | 2 | **EdTech Assistant** | ai, backend | Next.js, FastAPI, pgvector, Celery/Redis, OpenAI | [Repo](https://github.com/ThamiRoneo/edtech-assistant) |
 | 2 | **Toro Coffee Redesign** | frontend | React, Tailwind, heuristic audit | [Live](https://torocoffee.vercel.app/) · [Repo](https://github.com/ThamiRoneo/company-project1-toro) |
-| 2 | **TaskFlow Dashboard** | frontend | React, TS, Tailwind, Context API, Router | [Repo](https://github.com/ThamiRoneo/company-project2-project-management-dashboard) |
-| 2 | **NearbyTool** | capstone | React, TS, marketplace | [Live](https://founder-captone-nearbytool-app.vercel.app) · [Repo](https://github.com/ThamiRoneo/founder-captone-nearbytool-app) |
-| 2 | **E-commerce Order Processor** | frontend | Vanilla JS, Tailwind, JSON import/export | [Live](https://ecommerce-order-processor.vercel.app) · [Repo](https://github.com/ThamiRoneo/ecommerce-order-processor) |
 | 2 | **Portfolio site** | frontend | Next.js App Router, TS, Tailwind | [Live](https://thami-sithole-portfolio.vercel.app) · [Repo](https://github.com/ThamiSithole/thami-sithole-portfolio) |
 
 Accuracy of copy, status and attribution for these entries will be corrected in the later cleanup backlog. Use only verified URLs during implementation; omit unavailable links rather than inventing them.
@@ -232,6 +228,13 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 - `ProjectCard` is shared, so the same card preview also appears on Home's featured StokvelOS card. No Home source file changes in T13.
 - Explorer copy now reads `"N projects in this view"` with `"1 project in this view"` for a single result, and the composed empty state reads `"No work under this filter."` with `"The full set is still one click away."`
 - `npm run check`, six-width browser pass on `/projects`, keyboard filter pass and two-axis review passed; T13 shipped as PR #26.
+
+### T19 implementation record (2026-12-08)
+
+- Removed TaskForge API, TaskFlow Dashboard, NearbyTool and E-commerce Order Processor from `src/content/projects.ts` and the PRD inventory.
+- Added Straina preview/evidence screenshots from real Straina repo assets (`docs/screenshots/s8-manage-users.png`, `s9-manage-sources.png`, shipped in Straina PR #66/#76) converted to WebP: `straina-manage-users.webp` (1200x750) and `straina-manage-sources.webp` (1200x790).
+- Straina card now carries the manage-users preview and keeps PR #66 proof link; Evidence shows manage-users and manage-sources figures captioned to the PR #66 users/sources API and admin-screen contribution. No Straina attribution claim broadened.
+- `npm run lint` and `npm run typecheck` passed in the worktree; full `npm run check` build was running in background before this record was written (confirm in PR CI).
 
 ### T14 verification record (2026-11-28)
 

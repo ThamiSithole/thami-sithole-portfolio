@@ -45,6 +45,9 @@ export const projects: Project[] = [
     githubHref: "https://github.com/analystmodikwe/Straina",
     featured: true,
     categories: ["featured", "team"],
+    screenshots: ["/assets/screenshots/straina-manage-users.webp"],
+    screenshotAlt:
+      "Straina manage users screen showing profile roles and a role update control.",
     proofLinks: [
       { label: "View PR #66", href: "https://github.com/analystmodikwe/Straina/pull/66" },
     ],
@@ -113,24 +116,6 @@ export const projects: Project[] = [
     categories: ["mobile"],
   },
   {
-    name: "TaskForge API",
-    eyebrow: "Individual project · Backend",
-    summary:
-      "A REST API for task workflows with predictable CRUD endpoints and centralised error handling.",
-    problem:
-      "Small tools repeat the same task plumbing and invent different error shapes, which makes clients brittle.",
-    role: "API design, implementation and error-handling strategy.",
-    stack: ["Node.js", "Express", "REST", "JavaScript"],
-    highlights: [
-      "Consistent REST CRUD routes",
-      "Centralised error responses",
-      "Node and Express implementation",
-    ],
-    status: "Code available",
-    githubHref: "https://github.com/ThamiRoneo/taskforge-api",
-    categories: ["backend"],
-  },
-  {
     name: "EdTech Assistant",
     eyebrow: "Individual project · AI",
     summary:
@@ -165,62 +150,6 @@ export const projects: Project[] = [
     status: "Live app",
     liveHref: "https://torocoffee.vercel.app/",
     githubHref: "https://github.com/ThamiRoneo/company-project1-toro",
-    categories: ["frontend"],
-  },
-  {
-    name: "TaskFlow Dashboard",
-    eyebrow: "Individual project · Frontend",
-    summary:
-      "A project management dashboard for tracking work across boards and tasks.",
-    problem:
-      "Task context is scattered across tools, so teams lose track of ownership and progress.",
-    role: "Frontend implementation with React, TypeScript, Tailwind, Context API and Router.",
-    stack: ["React", "TypeScript", "Tailwind CSS", "Context API", "React Router"],
-    highlights: [
-      "Board and task navigation",
-      "Shared state with Context API",
-      "Client-side routing",
-    ],
-    status: "Code available",
-    githubHref: "https://github.com/ThamiRoneo/company-project2-project-management-dashboard",
-    categories: ["frontend"],
-  },
-  {
-    name: "NearbyTool",
-    eyebrow: "Capstone · Marketplace",
-    summary:
-      "A local marketplace that connects people with nearby tools and services.",
-    problem:
-      "Finding a tool nearby means scrolling through national classifieds with no location signal.",
-    role: "Frontend delivery with React and TypeScript.",
-    stack: ["React", "TypeScript", "Marketplace UX"],
-    highlights: [
-      "Location-led browsing",
-      "Supplier listings",
-      "Responsive React interface",
-    ],
-    status: "Live app",
-    liveHref: "https://founder-captone-nearbytool-app.vercel.app",
-    githubHref: "https://github.com/ThamiRoneo/founder-captone-nearbytool-app",
-    categories: ["capstone"],
-  },
-  {
-    name: "E-commerce Order Processor",
-    eyebrow: "Individual project · Frontend",
-    summary:
-      "A browser-based order processor that imports and exports order data without a backend.",
-    problem:
-      "Small teams need to move order data between spreadsheets and shop exports without manual cleanup.",
-    role: "Frontend implementation with vanilla JavaScript and Tailwind CSS.",
-    stack: ["JavaScript", "Tailwind CSS", "JSON"],
-    highlights: [
-      "JSON import and export",
-      "Client-side processing",
-      "Tailwind CSS interface",
-    ],
-    status: "Live app",
-    liveHref: "https://ecommerce-order-processor.vercel.app",
-    githubHref: "https://github.com/ThamiRoneo/ecommerce-order-processor",
     categories: ["frontend"],
   },
   {

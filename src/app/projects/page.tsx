@@ -58,6 +58,44 @@ export default function ProjectsPage() {
           </figure>
           <figure className="card overflow-hidden">
             <Image
+              src="/assets/screenshots/straina-manage-users.webp"
+              alt="Straina manage users screen listing profiles with a role selector for each user."
+              width={1200}
+              height={750}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full object-cover"
+            />
+            <figcaption className="grid gap-2 p-6">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-accent">
+                Straina
+              </span>
+              <span className="text-sm leading-relaxed text-muted">
+                The admin users screen lists profiles and exposes a role control, shipped in my
+                PR #66 work on the users API and admin screens.
+              </span>
+            </figcaption>
+          </figure>
+          <figure className="card overflow-hidden">
+            <Image
+              src="/assets/screenshots/straina-manage-sources.webp"
+              alt="Straina manage sources screen showing source records and status controls."
+              width={1200}
+              height={790}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full object-cover"
+            />
+            <figcaption className="grid gap-2 p-6">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-accent">
+                Straina
+              </span>
+              <span className="text-sm leading-relaxed text-muted">
+                The admin sources screen lists data sources and status controls, shipped in my
+                PR #66 work on the sources API and admin screens.
+              </span>
+            </figcaption>
+          </figure>
+          <figure className="card overflow-hidden">
+            <Image
               src="/assets/screenshots/riverside-community-hub-staff.webp"
               alt="Riverside Community Hub staff dashboard showing pending booking requests with approve and reject actions."
               width={1200}
