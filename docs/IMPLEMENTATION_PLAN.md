@@ -20,7 +20,7 @@
 | Repository | https://github.com/ThamiSithole/thami-sithole-portfolio |
 | Local path | `/home/kayron1/Work/thami-sithole-portfolio` (tracked Git checkout on `main`) |
 | Asset tooling | Higgsfield CLI 1.2.3 at `~/.local/bin/higgsfield` (authenticated, workspace selected, CLI generation blocked on trial); Higgsfield MCP connected and used for the full brand kit. |
-| Status | T0 to T17 shipped (PRs #12 to #31). T18 in progress: Riverside Community Hub real screenshots and Evidence figure. Straina/EdTech Assistant screenshots and per-project copy corrections remain in the user-led backlog. |
+| Status | T0 to T17 shipped (PRs #12 to #31). T18 in progress: Riverside Community Hub real screenshots and Evidence figure. Per-project copy corrections remain in the user-led backlog. |
 | Last updated | 8 Dec 2026 |
 
 ---
@@ -215,7 +215,7 @@ T1 can run in parallel with T2–T8. T4 depends on Higgsfield auth or the connec
 
 ### T13 — Projects evidence slice
 **Files:** `src/content/projects.ts`, `src/components/ProjectsExplorer.tsx`, `src/app/projects/page.tsx`, `public/assets/screenshots/*`, `docs/PRD.md`, `docs/designs/stitch-prompts.md`, this plan.
-**Decision:** after explicit user confirmation, `/projects` gains one Evidence section for real, captioned screens. Only StokvelOS screens are supplied now; Straina and EdTech Assistant slots stay deferred until real files arrive. The StokvelOS organiser home fills the existing card screenshot slot and the contributions ledger appears in the Evidence figure with a caption that states what it proves.
+**Decision:** after explicit user confirmation, `/projects` gains one Evidence section for real, captioned screens. Screens are supplied for currently listed projects; per-project content corrections remain in the user-led backlog. The StokvelOS organiser home fills the existing card screenshot slot and the contributions ledger appears in the Evidence figure with a caption that states what it proves.
 **Acceptance:** no new dependency or route, no invented screenshot or claim, no private or real user data in any published image, no em/en-dashes in visible copy, explorer count and empty copy rewritten in the agreed voice, and no horizontal overflow at 320px. Straina's role and highlights list only verifiable feature work and PR #66; the CI, deploy and release ownership claim is removed. The shared card preview is allowed to appear on Home's featured StokvelOS card; no Home source file changes.
 **Verify:** `npm run check`, six-width browser pass on `/projects`, keyboard filter pass, screenshot text review with OCR, and two-axis review.
 
@@ -351,7 +351,7 @@ If any of the three documents changes, update the others in the same edit sessio
 
 **Notes**
 - Source was the real Riverside Community Hub app UI rendered locally; mock data used only to avoid production/real-user exposure and to make the capture deterministic.
-- Straina and EdTech Assistant screenshots remain deferred until real files exist.
+- Straina and EdTech Assistant screenshots are included; per-project content corrections remain in the user-led backlog.
 
 ## 12. Shipped record
 

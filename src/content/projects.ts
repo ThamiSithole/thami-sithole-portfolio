@@ -114,6 +114,9 @@ export const projects: Project[] = [
     status: "Product specification approved · build in progress",
     githubHref: "https://github.com/ThamiRoneo/indlela-mvp",
     categories: ["mobile"],
+    screenshots: ["/assets/screenshots/indlela-mvp-home.png"],
+    screenshotAlt:
+      "Indlela MVP home screen screenshot.",
   },
   {
     name: "EdTech Assistant",
@@ -132,6 +135,9 @@ export const projects: Project[] = [
     status: "Code available",
     githubHref: "https://github.com/ThamiRoneo/edtech-assistant",
     categories: ["ai", "backend"],
+    screenshots: ["/assets/screenshots/edtech-assistant-home.png"],
+    screenshotAlt:
+      "EdTech Assistant landing page screenshot.",
   },
   {
     name: "Toro Coffee Redesign",
@@ -151,6 +157,9 @@ export const projects: Project[] = [
     liveHref: "https://torocoffee.vercel.app/",
     githubHref: "https://github.com/ThamiRoneo/company-project1-toro",
     categories: ["frontend"],
+    screenshots: ["/assets/screenshots/toro-coffee-redesign-home.png"],
+    screenshotAlt:
+      "Toro Coffee storefront home page screenshot.",
   },
   {
     name: "Portfolio site",
@@ -170,5 +179,8 @@ export const projects: Project[] = [
     liveHref: "https://thami-sithole-portfolio.vercel.app",
     githubHref: "https://github.com/ThamiSithole/thami-sithole-portfolio",
     categories: ["frontend"],
+    screenshots: ["/assets/screenshots/portfolio-site-home.png"],
+    screenshotAlt:
+      "Thami Sithole portfolio home page screenshot.",
   },
 ];
