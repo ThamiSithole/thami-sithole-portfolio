@@ -1,6 +1,6 @@
 # Implementation Plan — Thami Sithole Portfolio (responsive + build + craft)
 
-**Status:** Companion to `docs/PRD.md` v1.12 · **Version:** v1.11 · **Date:** 2026-11-29
+**Status:** Companion to `docs/PRD.md` v1.13 · **Version:** v1.12 · **Date:** 2026-12-08
 **Source of truth for requirements:** [`docs/PRD.md`](./PRD.md)  
 **Target folder:** `/home/kayron1/Work/thami-sithole-portfolio`
 
@@ -14,14 +14,14 @@
 | Field | Value |
 | --- | --- |
 | App name | Thami Sithole Portfolio |
-| Built from PRD version | v1.12 |
-| Screen designs | `docs/designs/stitch-prompts.md` v1.10 (S1–S5). No Stitch project URL yet. |
-| Plan version | v1.11 (final close-out, PRD v1.12 parity) |
+| Built from PRD version | v1.13 |
+| Screen designs | `docs/designs/stitch-prompts.md` v1.11 (S1–S5). No Stitch project URL yet. |
+| Plan version | v1.12 (Riverside evidence, PRD v1.13 parity) |
 | Repository | https://github.com/ThamiSithole/thami-sithole-portfolio |
 | Local path | `/home/kayron1/Work/thami-sithole-portfolio` (tracked Git checkout on `main`) |
 | Asset tooling | Higgsfield CLI 1.2.3 at `~/.local/bin/higgsfield` (authenticated, workspace selected, CLI generation blocked on trial); Higgsfield MCP connected and used for the full brand kit. |
-| Status | Shipped: T0 to T17 complete, full brand kit generated via MCP, PRs #12 to #30 merged. No slice is in progress. Remaining content corrections stay in the user-led backlog. |
-| Last updated | 29 Nov 2026 |
+| Status | T0 to T17 shipped (PRs #12 to #31). T18 in progress: Riverside Community Hub real screenshots and Evidence figure. Straina/EdTech Assistant screenshots and per-project copy corrections remain in the user-led backlog. |
+| Last updated | 8 Dec 2026 |
 
 ---
 
@@ -30,7 +30,7 @@
 Before writing any code:
 
 1. Read this whole file from top to bottom.
-2. Read `docs/PRD.md` v1.12.
+2. Read `docs/PRD.md` v1.13.
 3. Look at the screen designs in `docs/designs/stitch-prompts.md` v1.10 (S1–S5), especially the Style Guide and craft gates.
 4. Check Section 10. If a PRD requirement has no task, or this file contradicts the PRD or prompts, stop and ask the human. Do not guess.
 5. Check the stack and local constraints in Sections 3–4 (Node 26, npm, browser tooling, tracked Git history, CLI auth).
@@ -323,6 +323,35 @@ If any of the three documents changes, update the others in the same edit sessio
 2. Task scope removed → remove or mark it in PRD too, and remove the corresponding design detail from the prompts.
 3. Shipped slice → keep it marked shipped in all three documents and in the definition of done; expansion needs a new scope decision.
 4. Generated asset added, changed or removed → update the prompt slot table and T4.
+
+
+## 11.x T18 — Riverside Community Hub screenshots and Evidence (2026-12-08)
+
+**Goal:** add real, safe Riverside Community Hub screenshots for the project preview and Projects Evidence.
+
+**Files**
+- `src/content/projects.ts`
+- `src/app/projects/page.tsx`
+- `public/assets/screenshots/riverside-community-hub-home.webp`
+- `public/assets/screenshots/riverside-community-hub-staff.webp`
+- `docs/PRD.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/designs/stitch-prompts.md`
+
+**What was done**
+- Captured the local Riverside frontend (`/` and `/staff`) with Playwright against a disposable mocked API/session. No production data, no real users, no credentials, no secrets, no private repo content.
+- Exported 1200x887 WebP screenshots (stripped metadata) for project preview and Evidence.
+- Wired `riverside-community-hub-home.webp` as Riverside `screenshots[0]`/`screenshotAlt` in `src/content/projects.ts`.
+- Added a Riverside `Evidence` figure in `src/app/projects/page.tsx` with caption limited to visible proof (pending booking queue with approve/reject actions).
+
+**Verify**
+- `npm run check` (lint, typecheck, build) — pass.
+- `git diff --check` — pass.
+- Browser QA: `/` and `/projects` checked at 320/375/414/768/1024/1440 for image load, no overflow, and correct alt/caption.
+
+**Notes**
+- Source was the real Riverside Community Hub app UI rendered locally; mock data used only to avoid production/real-user exposure and to make the capture deterministic.
+- Straina and EdTech Assistant screenshots remain deferred until real files exist.
 
 ## 12. Shipped record
 
