@@ -1,6 +1,6 @@
 # Implementation Plan — Thami Sithole Portfolio (responsive + build + craft)
 
-**Status:** Companion to `docs/PRD.md` v1.13 · **Version:** v1.12 · **Date:** 2026-12-08
+**Status:** Companion to `docs/PRD.md` v1.14 · **Version:** v1.13 · **Date:** 2026-12-08
 **Source of truth for requirements:** [`docs/PRD.md`](./PRD.md)  
 **Target folder:** `/home/kayron1/Work/thami-sithole-portfolio`
 

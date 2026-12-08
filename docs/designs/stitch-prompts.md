@@ -175,7 +175,7 @@ Design screen "S2" for my responsive web portfolio at **1440 × 900 desktop** an
 - Offline: N/A — static content.
 - Success: selecting a chip updates the grid without reload; count changes, selected chip uses `accent/15` and `accent`, focus ring stays visible.
 
-**Sample content:** `"Straina"`, `"StokvelOS"`, `"Riverside Community Hub"`, `"Indlela MVP"`, `"TaskForge API"`, `"EdTech Assistant"`, `"Toro Coffee Redesign"`, `"TaskFlow Dashboard"`, `"NearbyTool"`, `"E-commerce Order Processor"`, `"Portfolio site"`, `"South Africa"`, `"Rustenburg"`, `"stokvels"`, `"2026-11-24"`.
+**Sample content:** `"Straina"`, `"StokvelOS"`, `"Riverside Community Hub"`, `"Indlela MVP"`, `"EdTech Assistant"`, `"Toro Coffee Redesign"`, `"Portfolio site"`, `"South Africa"`, `"Rustenburg"`, `"stokvels"`, `"2026-11-24"`. Straina card/Evidence may show manage-users/manage-sources admin screens tied to PR #66.
 
 **TODOs:** none.
 
