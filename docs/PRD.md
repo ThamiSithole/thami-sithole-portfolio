@@ -303,7 +303,7 @@ The implementation plan’s section 10 contains the full PRD → task coverage m
 | [#29](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/29) | Personalise Footer: email and LinkedIn links | merged 29 Nov 2026 |
 | [#30](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/30) | Personalise 404: plain not-found copy | merged 29 Nov 2026 |
 | [#31](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/31) | Final docs close-out: personalisation pass complete | merged 29 Nov 2026 |
-| [TBD](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/TBD) | Add Riverside Community Hub project screenshots and Evidence figure | pending |
+| [#32](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/32) | Add Riverside Community Hub project screenshots and Evidence figure | in review |
 
 Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. T18 is in progress for Riverside evidence; remaining content corrections (Straina/EdTech Assistant screenshots and per-project copy fixes) stay in the user-led backlog.
 
