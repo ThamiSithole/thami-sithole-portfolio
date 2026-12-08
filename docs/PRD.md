@@ -45,13 +45,13 @@ Recorded as the pre-build problem statement; shipped scope is in §10 and §13.
 **Deferred to user-led cleanup later (does not block responsive/build work):**
 - Fix broken Indlela repo link (`indlela-app` → `indlela-mvp`).
 - Update stale StokvelOS status and merge [PR #43](https://github.com/ThamiSithole/stokvelos/pull/43).
-- Expand the `/about` toolkit beyond 9 chips. Straina and EdTech Assistant screenshots remain deferred until the user supplies real files; StokvelOS screens shipped in T13 as PR #26. The generated brand assets in v1.3 are not per-project screenshots.
+- Expand the `/about` toolkit beyond 9 chips. Currently listed project screenshots are in scope; per-project content corrections remain in the user-led backlog. StokvelOS screens shipped in T13 as PR #26. The generated brand assets in v1.3 are not per-project screenshots.
 - Link both GitHub accounts (`ThamiSithole` and `ThamiRoneo`) and the Straina PR.
 - Add a dedicated `/skills` route if needed later; skills stay in `/about` for this pass.
 
 **Closed across the site in T15 (2026-11-29):** T13 closed the `/projects` wording with verifiable feature work and PR #66 after git-history review showed the CI, deploy and release files were authored by another team member. T15 removes the stale ownership claim from the `/about` intro and its S3 prompt; About now mentions Straina only as a team build.
 
-**Riverside evidence (T18, 2026-12-08):** Riverside Community Hub now shows a real home-page preview on its project card and a real staff-dashboard screen in `Evidence`. Screens were captured from the local Riverside frontend against a disposable mocked API/session (no production data, no real user data, no secrets, no credentials in frame). Straina and EdTech Assistant screenshots remain deferred until real files exist.
+**Riverside evidence (T18, 2026-12-08):** Riverside Community Hub now shows a real home-page preview on its project card and a real staff-dashboard screen in `Evidence`. Screens were captured from the local Riverside frontend against a disposable mocked API/session (no production data, no real user data, no secrets, no credentials in frame). Straina and EdTech Assistant screenshots are covered by separate project slices; per-project content corrections stay in the user-led backlog.
 
 **In scope from v1.3 (higgsfield-websites craft lens, applied to Stitch prompts and implementation):**
 - Replace the near-black plus cyan/violet two-accent scheme with one slate base and one coral accent.
@@ -308,7 +308,7 @@ The implementation plan’s section 10 contains the full PRD → task coverage m
 | [#31](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/31) | Final docs close-out: personalisation pass complete | merged 29 Nov 2026 |
 | [#32](https://github.com/ThamiSithole/thami-sithole-portfolio/pull/32) | Add Riverside Community Hub project screenshots and Evidence figure | in review |
 
-Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. T18 is in progress for Riverside evidence; remaining content corrections (Straina/EdTech Assistant screenshots and per-project copy fixes) stay in the user-led backlog.
+Each PR passed the required `check` status and was squash-merged into `main`. The Straina attribution item in §5 is closed on `/projects` by shipped T13 and on `/about` by shipped T15. T18 is in progress for Riverside evidence; remaining per-project copy corrections stay in the user-led backlog.
 
 ---
 Related: [`docs/IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) · [`docs/designs/stitch-prompts.md`](./designs/stitch-prompts.md) · [[Home]]
