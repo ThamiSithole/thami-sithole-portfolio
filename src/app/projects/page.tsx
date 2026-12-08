@@ -58,10 +58,10 @@ export default function ProjectsPage() {
           </figure>
           <figure className="card overflow-hidden">
             <Image
-              src="/assets/screenshots/straina-manage-users.webp"
+              src="/assets/screenshots/straina-manage-users.png"
               alt="Straina manage users screen listing profiles with a role selector for each user."
-              width={1200}
-              height={750}
+              width={1439}
+              height={899}
               sizes="(max-width: 1024px) 100vw, 560px"
               className="h-auto w-full object-cover"
             />
@@ -77,10 +77,10 @@ export default function ProjectsPage() {
           </figure>
           <figure className="card overflow-hidden">
             <Image
-              src="/assets/screenshots/straina-manage-sources.webp"
+              src="/assets/screenshots/straina-manage-sources.png"
               alt="Straina manage sources screen showing source records and status controls."
-              width={1200}
-              height={790}
+              width={1424}
+              height={937}
               sizes="(max-width: 1024px) 100vw, 560px"
               className="h-auto w-full object-cover"
             />

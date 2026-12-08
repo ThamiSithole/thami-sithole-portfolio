@@ -45,7 +45,7 @@ export const projects: Project[] = [
     githubHref: "https://github.com/analystmodikwe/Straina",
     featured: true,
     categories: ["featured", "team"],
-    screenshots: ["/assets/screenshots/straina-manage-users.webp"],
+    screenshots: ["/assets/screenshots/straina-manage-users.png"],
     screenshotAlt:
       "Straina manage users screen showing profile roles and a role update control.",
     proofLinks: [
@@ -90,6 +90,7 @@ export const projects: Project[] = [
       "Supabase Auth and row level security",
     ],
     status: "Code available",
+    liveHref: "https://riverside-community-hub-platform.vercel.app/",
     githubHref: "https://github.com/ThamiRoneo/riverside-community-hub-platform",
     featured: true,
     categories: ["featured", "frontend", "backend"],
