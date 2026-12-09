@@ -151,7 +151,7 @@ type Project = {
 |---|---|---|---|---|
 | 1 | **Straina** | featured, team | React 19, TS, Vite, Tailwind, Supabase; PR #66, live app; role limited to verifiable feature work | [Live](https://straina-eight.vercel.app/) · [Repo](https://github.com/analystmodikwe/Straina) · [PR #66](https://github.com/analystmodikwe/Straina/pull/66) |
 | 1 | **StokvelOS** | featured, capstone | Next.js 15, TS, Supabase, RLS; 59 unit + 72 DB tests; real screen evidence shipped in PR #26 | [Live](https://stokvelos-mu.vercel.app) · [Repo](https://github.com/ThamiSithole/stokvelos) |
-| 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS | [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
+| 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS | [Live](https://riverside-community-hub-platform.vercel.app/) · [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
 | 1 | **Indlela MVP** | mobile | Expo, TS, Supabase migrations/RLS/Storage, Maestro | [Repo](https://github.com/ThamiRoneo/indlela-mvp) |
 | 2 | **EdTech Assistant** | ai, backend | Next.js, FastAPI, pgvector, Celery/Redis, OpenAI | [Repo](https://github.com/ThamiRoneo/edtech-assistant) |
 | 2 | **Toro Coffee Redesign** | frontend | React, Tailwind, heuristic audit | [Live](https://torocoffee.vercel.app/) · [Repo](https://github.com/ThamiRoneo/company-project1-toro) |
@@ -232,7 +232,7 @@ Accuracy of copy, status and attribution for these entries will be corrected in 
 ### T19 implementation record (2026-12-08)
 
 - Removed TaskForge API, TaskFlow Dashboard, NearbyTool and E-commerce Order Processor from `src/content/projects.ts` and the PRD inventory.
-- Added Straina preview/evidence screenshots from real Straina repo assets (`docs/screenshots/s8-manage-users.png`, `s9-manage-sources.png`, shipped in Straina PR #66/#76) converted to WebP: `straina-manage-users.webp` (1200x750) and `straina-manage-sources.webp` (1200x790).
+- Added Straina preview/evidence screenshots from real Straina repo assets (`docs/screenshots/s8-manage-users.png`, `s9-manage-sources.png`, shipped in Straina PR #66/#76), copied verbatim as PNG: `straina-manage-users.png` (1439x899) and `straina-manage-sources.png` (1424x937).
 - Straina card now carries the manage-users preview and keeps PR #66 proof link; Evidence shows manage-users and manage-sources figures captioned to the PR #66 users/sources API and admin-screen contribution. No Straina attribution claim broadened.
 - `npm run lint` and `npm run typecheck` passed in the worktree; full `npm run check` build was running in background before this record was written (confirm in PR CI).
 
