@@ -351,7 +351,31 @@ If any of the three documents changes, update the others in the same edit sessio
 
 **Notes**
 - Source was the real Riverside Community Hub app UI rendered locally; mock data used only to avoid production/real-user exposure and to make the capture deterministic.
-- Straina and EdTech Assistant screenshots are included; per-project content corrections remain in the user-led backlog.
+- Straina screenshots shipped in PR #33; opengradeloop current-state screenshots are recorded under T20 below. Remaining per-project content corrections stay in the user-led backlog.
+
+## 11.y T20 — opengradeloop current-state update and evidence (2026-12-15)
+
+**Goal:** replace the stale project entry with the current opengradeloop product state, links, and clear PNG evidence.
+
+**Files**
+- `src/content/projects.ts`, `src/app/projects/page.tsx`, `src/app/about/page.tsx`, `src/lib/stack-icons.ts`
+- `public/assets/screenshots/opengradeloop-dashboard.png`, `public/assets/screenshots/opengradeloop-mastery.png`, `public/assets/screenshots/opengradeloop-tutor.png`
+- `docs/PRD.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/designs/stitch-prompts.md`
+
+**What was done**
+- Renamed the project to the current brand casing `opengradeloop` and updated summary, problem, role, stack, highlights, status, and links from the OpenGradeLoop repo and deployment configuration. Live frontend is `https://frontend-rose-seven-61.vercel.app/`; repo is `https://github.com/ThamiRoneo/opengradeloop`.
+- Captured real OpenGradeLoop frontend UI from `origin/main` (`97ef8df`; tree identical to `711eb26`) in local demo mode with Playwright route interception and deterministic synthetic demo data. No production account, real user data, credentials, or secrets are shown.
+- Exported direct PNG screenshots: dashboard/mastery at 2880x2128 (1440x1064 viewport, DSF 2) and tutor at 2400x1774 (1200x887 viewport, DSF 2). Wired the dashboard as the card preview and mastery/tutor as Evidence figures with captions limited to visible proof.
+- Replaced the single About-page proper noun with `opengradeloop`; approach, route structure, and shared card layout unchanged.
+
+**Verify**
+- `npm run lint`, `npm run typecheck`, and `npm run build` passed (first build attempt hit a transient Google Fonts fetch timeout; retry passed).
+- Browser QA on `/projects` and `/about`.
+- PNG dimension/file checks and OCR spot checks for current brand and screen labels.
+
+**Notes**
+- Demo-mode banner and sample scores are visible in the captures; captions do not claim production learner data.
+- Stack wording uses Gemini from the repo README and Render blueprint, which configure Gemini models behind an OpenAI-compatible endpoint.
 
 ## 12. Shipped record
 

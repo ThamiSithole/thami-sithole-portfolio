@@ -86,7 +86,7 @@ Background treatment: slate base with a very subtle warm paper grain plate from 
 
 1. **SiteHeader** — variants: `desktop`, `mobile-closed`, `mobile-open`, `active-link`. Fixed at `top-3` with full-width gutters and a horizontally centred glass pill: `ink/70`, blur, one 1px `line/70` outline, rounded-full pill, no filled bar. Nav links and toggle keep the 12px control radius. Generated monogram mark `"TS"`, name `"Thami Sithole"`, subtitle `"Software engineer"`, nav labels `"Home"`, `"About"`, `"Projects"`, `"Contact"`. Active link uses `accent/15` background and `accent` text. Nav is one line at desktop, height at most 80px. Mobile collapse declared explicitly: below 640px the links hide and the toggle shows; `mobile-open` puts a 12px-radius glass dropdown below the pill with the same labels, preserving `aria-expanded`/`aria-controls`, Escape close, route-change close and focus return.
 2. **SiteFooter** — variants: `desktop-row`, `mobile-stacked`. Name `"Thami Sithole"`, tagline `"Building software that is useful, testable and clear to use."`, links `"About"`, `"Projects"`, `"Contact"`, `"Get in touch"`, `"Open LinkedIn"`, `"Open GitHub"`. `"Get in touch"` uses `mailto:Thamironeo.sithole@gmail.com`; `"Open LinkedIn"` uses `https://www.linkedin.com/in/thami-sithole-71566b143/` and carries a screen-reader-only new-tab cue. T16 adds the last two links without changing existing labels. Mobile collapse: below 640px links wrap under the name with no horizontal scroll.
-3. **ProjectCard** — variants: `featured`, `compact`, `with-proof-links`, `with-screenshot-slot`. Fields in order: eyebrow, status badge, category labels, name, summary, optional screenshot slot, `Problem`, `Role`, highlights (dot bullets), shadcn icon-and-label technology badges, link row. The screenshot slot is optional; StokvelOS fills it with the real organiser home screen from `public/assets/screenshots/stokvelos-home.webp` and supplies a project-specific `screenshotAlt`. Published screenshots use 1200x887 crops. Straina and EdTech Assistant can show real screenshots; per-project content corrections stay in the user-led backlog. Each card is its own component instance, not a shared card utility class.
+3. **ProjectCard** — variants: `featured`, `compact`, `with-proof-links`, `with-screenshot-slot`. Fields in order: eyebrow, status badge, category labels, name, summary, optional screenshot slot, `Problem`, `Role`, highlights (dot bullets), shadcn icon-and-label technology badges, link row. The screenshot slot is optional; StokvelOS fills it with the real organiser home screen from `public/assets/screenshots/stokvelos-home.webp` and supplies a project-specific `screenshotAlt`. Published screenshots use 1200x887 crops. opengradeloop fills its slot with the real dashboard screen from `public/assets/screenshots/opengradeloop-dashboard.png` and supplies a project-specific `screenshotAlt`; per-project content corrections stay in the user-led backlog. Each card is its own component instance, not a shared card utility class.
 4. **StatusBadge** — variants: `"Live · team capstone"`, `"Phase 2 complete · preparing for Vercel deployment"`, `"Product specification approved · build in progress"`. Muted text, hairline border, no filled background, one accent dot for the active status.
 5. **Technology badge / Toolkit badge (shadcn `Badge`) and category tag (plain span)** — technology variants: `default`, `stack`; 12px radius, 1px `line` border, 12px semibold JetBrains Mono text, faint accent tint for `stack`. Each technology and toolkit badge pairs the visible label with a decorative icon: a local brand SVG for brand-backed labels, or a same-palette lucide glyph for conceptual labels without a brand mark. Both icon kinds are hidden from screen readers. Category tags use the same 12px tag treatment (border, radius, tint and font) but are plain spans, not shadcn `Badge`; the component 4 status badge stays unchanged.
 6. **FilterChip** — variants: `unselected`, `selected` (`aria-pressed`), `focus-visible`. Labels: `"All"`, `"Featured"`, `"Team"`, `"Capstone"`, `"Frontend"`, `"Backend"`, `"Mobile"`, `"AI"`. Selected uses `accent/15` and `accent`. Each chip has an `:active` scale of 0.98.
@@ -163,7 +163,7 @@ Design screen "S2" for my responsive web portfolio at **1440 × 900 desktop** an
 - Background uses the subtle paper-grain plate `public/assets/section-plate-projects.png` at low opacity.
 - Grid of `ProjectCard`s: 1 column mobile, 2 columns tablet, 3 columns desktop, 24px gap. Featured order `"Straina"`, `"StokvelOS"`, `"Riverside Community Hub"`. The 3-column grid is a project grid, not an equal feature-card row, and is required by the PRD.
 - Each chip and card has an `:active` scale of 0.98. Filter change is a transform-only transition, never opacity-to-zero.
-- Below the grid, an `"Evidence"` section with a short intro and captioned figures. Heading is `"Evidence"`, intro reads `"Screens from work I can show publicly. Each caption says what the screen proves."` Include the real StokvelOS contributions ledger and the real Riverside Community Hub staff dashboard. Each caption names the project and only what the screen proves. No empty placeholder cards for projects without a supplied screen.
+- Below the grid, an `"Evidence"` section with a short intro and captioned figures. Heading is `"Evidence"`, intro reads `"Screens from work I can show publicly. Each caption says what the screen proves."` Include the real StokvelOS contributions ledger, the real Riverside Community Hub staff dashboard, and the real opengradeloop mastery and tutor screens (`opengradeloop-mastery.png`, `opengradeloop-tutor.png`). Each caption names the project and only what the screen proves. No empty placeholder cards for projects without a supplied screen.
 - `SiteFooter`.
 
 **States (PRD §7 / §10):**
@@ -175,7 +175,7 @@ Design screen "S2" for my responsive web portfolio at **1440 × 900 desktop** an
 - Offline: N/A — static content.
 - Success: selecting a chip updates the grid without reload; count changes, selected chip uses `accent/15` and `accent`, focus ring stays visible.
 
-**Sample content:** `"Straina"`, `"StokvelOS"`, `"Riverside Community Hub"`, `"Indlela MVP"`, `"EdTech Assistant"`, `"Toro Coffee Redesign"`, `"Portfolio site"`, `"South Africa"`, `"Rustenburg"`, `"stokvels"`, `"2026-11-24"`. Straina card/Evidence may show manage-users/manage-sources admin screens tied to PR #66.
+**Sample content:** `"Straina"`, `"StokvelOS"`, `"Riverside Community Hub"`, `"Indlela MVP"`, `"opengradeloop"`, `"Toro Coffee Redesign"`, `"Portfolio site"`, `"South Africa"`, `"Rustenburg"`, `"stokvels"`, `"2026-11-24"`. Straina card/Evidence may show manage-users/manage-sources admin screens tied to PR #66. opengradeloop card/Evidence may show dashboard, mastery, and tutor PNG screens in demo mode with sample progress.
 
 **TODOs:** none.
 
@@ -194,7 +194,7 @@ Design screen "S3" for my responsive web portfolio at **1440 × 900 desktop** an
 - No eyebrow. Page heading `"I am an AI-augmented software engineer building products end to end."` (T15 exception to the 8-word headline cap).
 - Three intro paragraphs, approved verbatim by the user in T15 and exempt from the 25-word subtext cap:
   1. `"I am an AI-augmented software engineer working across frontend, backend and data. I like starting with the real constraint behind a request, then making the decision visible in tests, permissions and a clear interface."`
-  2. `"My recent work spans StokvelOS group savings, the EdTech Assistant and team builds like Straina. The thread through them is the same: make the system understandable to a user and provable to a reviewer."`
+  2. `"My recent work spans StokvelOS group savings, opengradeloop and team builds like Straina. The thread through them is the same: make the system understandable to a user and provable to a reviewer."`
   3. `"I am most useful where product thinking and engineering meet, and I stay curious about the person who has to use what we ship."`
 - No Straina CI, deployment or release ownership claim. The stale T13 wording is closed here; `/about` now mentions Straina only as a team build.
 - Section `"Where I focus"` with three staggered rows, not three equal cards: `"Frontend"`, `"Backend & data"`, `"Release engineering"`. Alternate the alignment of the note column.
@@ -214,7 +214,7 @@ Design screen "S3" for my responsive web portfolio at **1440 × 900 desktop** an
 - Offline: N/A — no offline mode in this pass.
 - Success: N/A — view-only page.
 
-**Sample content:** `"Thami Sithole"`, `"Straina"`, `"StokvelOS"`, `"EdTech Assistant"`, `"South Africa"`, `"2026-11-24"`.
+**Sample content:** `"Thami Sithole"`, `"Straina"`, `"StokvelOS"`, `"opengradeloop"`, `"South Africa"`, `"2026-11-24"`.
 
 **TODOs:** none.
 

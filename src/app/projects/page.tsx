@@ -96,6 +96,44 @@ export default function ProjectsPage() {
           </figure>
           <figure className="card overflow-hidden">
             <Image
+              src="/assets/screenshots/opengradeloop-mastery.png"
+              alt="opengradeloop mastery screen showing topic scores with prerequisite notes, focus areas and topics ready to study."
+              width={2880}
+              height={2128}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full object-cover"
+            />
+            <figcaption className="grid gap-2 p-6">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-accent">
+                opengradeloop
+              </span>
+              <span className="text-sm leading-relaxed text-muted">
+                Mastery by topic sits beside prerequisite blockers, focus areas, and topics ready
+                to study.
+              </span>
+            </figcaption>
+          </figure>
+          <figure className="card overflow-hidden">
+            <Image
+              src="/assets/screenshots/opengradeloop-tutor.png"
+              alt="opengradeloop tutor conversation showing step-by-step visual working for an equation and a fraction."
+              width={2400}
+              height={1774}
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="h-auto w-full object-cover"
+            />
+            <figcaption className="grid gap-2 p-6">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-accent">
+                opengradeloop
+              </span>
+              <span className="text-sm leading-relaxed text-muted">
+                The tutor works one step at a time and can render structured visual working beside
+                its explanation.
+              </span>
+            </figcaption>
+          </figure>
+          <figure className="card overflow-hidden">
+            <Image
               src="/assets/screenshots/riverside-community-hub-staff.webp"
               alt="Riverside Community Hub staff dashboard showing pending booking requests with approve and reject actions."
               width={1200}
