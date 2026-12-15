@@ -79,22 +79,22 @@ export const projects: Project[] = [
     name: "Riverside Community Hub",
     eyebrow: "Team project · Community services",
     summary:
-      "A community hub that brings local services, information and coordination into one accessible web experience.",
+      "A community platform for local programmes, room and equipment bookings, donations, membership, and role-based staff dashboards.",
     problem:
       "Community information is scattered across notices and word of mouth, so residents miss services they qualify for.",
     role: "Frontend and backend delivery with React, Node and Express, plus Supabase Auth and row level security.",
     stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "Row Level Security"],
     highlights: [
-      "React and TypeScript frontend",
-      "Node and Express API",
-      "Supabase Auth and row level security",
+      "Programme listings with a live donation campaign progress card",
+      "Room and equipment bookings with member request flows",
+      "Staff booking queue, inventory management, and role-based dashboards",
     ],
-    status: "Code available",
+    status: "Live app",
     liveHref: "https://riverside-community-hub-platform.vercel.app/",
     githubHref: "https://github.com/ThamiRoneo/riverside-community-hub-platform",
     featured: true,
     categories: ["featured", "frontend", "backend"],
-    screenshots: ["/assets/screenshots/riverside-community-hub-home.webp"],
+    screenshots: ["/assets/screenshots/riverside-community-hub-home.png"],
     screenshotAlt:
       "Riverside Community Hub home page showing community support, a current campaign progress card and featured programmes.",
   },

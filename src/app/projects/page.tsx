@@ -117,8 +117,8 @@ export default function ProjectsPage() {
             <Image
               src="/assets/screenshots/opengradeloop-tutor.png"
               alt="opengradeloop tutor conversation showing step-by-step visual working for an equation and a fraction."
-              width={2400}
-              height={1774}
+              width={2880}
+              height={2128}
               sizes="(max-width: 1024px) 100vw, 560px"
               className="h-auto w-full object-cover"
             />
@@ -134,10 +134,10 @@ export default function ProjectsPage() {
           </figure>
           <figure className="card overflow-hidden">
             <Image
-              src="/assets/screenshots/riverside-community-hub-staff.webp"
+              src="/assets/screenshots/riverside-community-hub-staff.png"
               alt="Riverside Community Hub staff dashboard showing pending booking requests with approve and reject actions."
-              width={1200}
-              height={887}
+              width={2880}
+              height={2128}
               sizes="(max-width: 1024px) 100vw, 560px"
               className="h-auto w-full object-cover"
             />
