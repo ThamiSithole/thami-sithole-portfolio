@@ -151,7 +151,7 @@ type Project = {
 |---|---|---|---|---|
 | 1 | **Straina** | featured, team | React 19, TS, Vite, Tailwind, Supabase; PR #66, live app; role limited to verifiable feature work | [Live](https://straina-eight.vercel.app/) · [Repo](https://github.com/analystmodikwe/Straina) · [PR #66](https://github.com/analystmodikwe/Straina/pull/66) |
 | 1 | **StokvelOS** | featured, capstone | Next.js 15, TS, Supabase, RLS; 59 unit + 72 DB tests; real screen evidence shipped in PR #26 | [Live](https://stokvelos-mu.vercel.app) · [Repo](https://github.com/ThamiSithole/stokvelos) |
-| 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS | [Live](https://riverside-community-hub-platform.vercel.app/) · [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
+| 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS; programmes, bookings, staff queue, donations | [Live](https://riverside-community-hub-platform.vercel.app/) · [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
 | 1 | **Indlela MVP** | mobile | Expo, TS, Supabase migrations/RLS/Storage, Maestro | [Repo](https://github.com/ThamiRoneo/indlela-mvp) |
 | 2 | **opengradeloop** | ai, backend | Next.js, FastAPI, pgvector, Celery/Redis, Gemini; rubric grading, mastery/prerequisites, adaptive practice, visual tutor | [Live](https://frontend-rose-seven-61.vercel.app/) · [Repo](https://github.com/ThamiRoneo/opengradeloop) |
 | 2 | **Toro Coffee Redesign** | frontend | React, Tailwind, heuristic audit | [Live](https://torocoffee.vercel.app/) · [Repo](https://github.com/ThamiRoneo/company-project1-toro) |

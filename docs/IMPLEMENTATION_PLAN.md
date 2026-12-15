@@ -377,6 +377,25 @@ If any of the three documents changes, update the others in the same edit sessio
 - Demo-mode banner and sample scores are visible in the captures; captions do not claim production learner data.
 - Stack wording uses Gemini from the repo README and Render blueprint, which configure Gemini models behind an OpenAI-compatible endpoint.
 
+## 11.z T21a — Slice 1: tutor retake and Riverside PNG refresh (2026-12-15)
+
+**Goal:** retake the opengradeloop tutor Evidence with the same example on the latest source, and replace Riverside WebP screenshots with fully rendered high-resolution PNGs.
+
+**Files**
+- `src/content/projects.ts`, `src/app/projects/page.tsx`
+- `public/assets/screenshots/opengradeloop-tutor.png`, `public/assets/screenshots/riverside-community-hub-home.png`, `public/assets/screenshots/riverside-community-hub-staff.png`
+- `docs/PRD.md`, `docs/IMPLEMENTATION_PLAN.md`
+
+**What was done**
+- Recaptured opengradeloop dashboard, mastery, and tutor from local `origin/main` (`e92ba88`) in demo mode with the same synthetic API data and the same tutor example. Dashboard/mastery bytes are unchanged; the tutor PNG is new at 2880x2128 with KaTeX-typeset visual labels. Updated the tutor Evidence dimensions to match.
+- Recaptured Riverside home and staff from local `origin/main` (`6c8f745`) at 2880x2128 PNG. Capture waited for the full page to render: all images complete, sections scrolled through, fonts ready, then screenshot. Home is the signed-out public view; staff uses a disposable mocked session/API with synthetic demo data only.
+- Updated Riverside status to Live app and highlights to verified programme, booking, campaign, staff queue, and inventory features. Removed the two Riverside WebP files.
+
+**Verify**
+- `npm run check` passed.
+- Rendered `/projects` HTML contains the new PNG paths and no Riverside WebP paths; direct PNG URLs return HTTP 200.
+- Source PNGs visually inspected at full size.
+
 ## 12. Shipped record
 
 The canonical PR table is in [`docs/PRD.md` §13](./PRD.md#13-shipped-record). It is the single source for PR scope and merge results; do not duplicate it here.
