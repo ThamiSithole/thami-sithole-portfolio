@@ -51,7 +51,7 @@ Recorded as the pre-build problem statement; shipped scope is in §10 and §13.
 
 **Closed across the site in T15 (2026-11-29):** T13 closed the `/projects` wording with verifiable feature work and PR #66 after git-history review showed the CI, deploy and release files were authored by another team member. T15 removes the stale ownership claim from the `/about` intro and its S3 prompt; About now mentions Straina only as a team build.
 
-**Riverside evidence (T18, 2026-12-08):** Riverside Community Hub now shows a real home-page preview on its project card and a real staff-dashboard screen in `Evidence`. Screens were captured from the local Riverside frontend against a disposable mocked API/session (no production data, no real user data, no secrets, no credentials in frame). Straina and EdTech Assistant screenshots are covered by separate project slices; per-project content corrections stay in the user-led backlog.
+**Riverside evidence (T18, 2026-12-08):** Riverside Community Hub now shows a real home-page preview on its project card and a real staff-dashboard screen in `Evidence`. Screens were captured from the local Riverside frontend against a disposable mocked API/session (no production data, no real user data, no secrets, no credentials in frame). Straina screenshots shipped in PR #33 and opengradeloop current-state screenshots ship in the T20 update; remaining per-project content corrections stay in the user-led backlog.
 
 **In scope from v1.3 (higgsfield-websites craft lens, applied to Stitch prompts and implementation):**
 - Replace the near-black plus cyan/violet two-accent scheme with one slate base and one coral accent.
@@ -153,7 +153,7 @@ type Project = {
 | 1 | **StokvelOS** | featured, capstone | Next.js 15, TS, Supabase, RLS; 59 unit + 72 DB tests; real screen evidence shipped in PR #26 | [Live](https://stokvelos-mu.vercel.app) · [Repo](https://github.com/ThamiSithole/stokvelos) |
 | 1 | **Riverside Community Hub** | featured, frontend, backend | React, TS, Node/Express, Supabase Auth/RLS | [Live](https://riverside-community-hub-platform.vercel.app/) · [Repo](https://github.com/ThamiRoneo/riverside-community-hub-platform) |
 | 1 | **Indlela MVP** | mobile | Expo, TS, Supabase migrations/RLS/Storage, Maestro | [Repo](https://github.com/ThamiRoneo/indlela-mvp) |
-| 2 | **EdTech Assistant** | ai, backend | Next.js, FastAPI, pgvector, Celery/Redis, OpenAI | [Repo](https://github.com/ThamiRoneo/edtech-assistant) |
+| 2 | **opengradeloop** | ai, backend | Next.js, FastAPI, pgvector, Celery/Redis, Gemini; rubric grading, mastery/prerequisites, adaptive practice, visual tutor | [Live](https://frontend-rose-seven-61.vercel.app/) · [Repo](https://github.com/ThamiRoneo/opengradeloop) |
 | 2 | **Toro Coffee Redesign** | frontend | React, Tailwind, heuristic audit | [Live](https://torocoffee.vercel.app/) · [Repo](https://github.com/ThamiRoneo/company-project1-toro) |
 | 2 | **Portfolio site** | frontend | Next.js App Router, TS, Tailwind | [Live](https://thami-sithole-portfolio.vercel.app) · [Repo](https://github.com/ThamiSithole/thami-sithole-portfolio) |
 

@@ -59,7 +59,7 @@ export default function AboutPage() {
               tests, permissions and a clear interface.
             </p>
             <p>
-              My recent work spans StokvelOS group savings, the EdTech Assistant and team builds like
+              My recent work spans StokvelOS group savings, opengradeloop and team builds like
               Straina. The thread through them is the same: make the system understandable to a user
               and provable to a reviewer.
             </p>
