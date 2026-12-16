@@ -27,6 +27,40 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "OpenGradeLoop",
+    eyebrow: "Individual project · AI education",
+    summary:
+      "An AI-powered K-12 math tutor that marks submitted work against curriculum rubrics, tracks mastery by topic, and points each learner to the next prerequisite worth practising.",
+    problem:
+      "A correct or incorrect final answer does not show which reasoning step or prerequisite is blocking a learner, so feedback and practice can easily miss the actual gap.",
+    role: "Full-stack delivery across the Next.js learning app, FastAPI grading and tutor APIs, mastery and practice services, pgvector retrieval, and Celery workers.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Clerk",
+      "FastAPI",
+      "PostgreSQL",
+      "pgvector",
+      "Celery",
+      "Redis",
+      "Gemini",
+    ],
+    highlights: [
+      "Criterion-level rubric feedback for typed and photographed math working",
+      "Mastery scores, gap reports, and prerequisite-aware next steps by topic",
+      "Adaptive practice plus a Socratic tutor with rendered math and structured visual working",
+    ],
+    status: "Live app",
+    liveHref: "https://frontend-rose-seven-61.vercel.app/",
+    githubHref: "https://github.com/ThamiRoneo/opengradeloop",
+    featured: true,
+    categories: ["featured", "ai", "backend"],
+    screenshots: ["/assets/screenshots/opengradeloop-dashboard.png"],
+    screenshotAlt:
+      "opengradeloop dashboard showing curriculum mastery, focus topics and recent submissions.",
+  },
+  {
     name: "Straina",
     eyebrow: "Team project · Public health",
     summary:
@@ -43,8 +77,7 @@ export const projects: Project[] = [
     status: "Live · team capstone",
     liveHref: "https://straina-eight.vercel.app/",
     githubHref: "https://github.com/analystmodikwe/Straina",
-    featured: true,
-    categories: ["featured", "team"],
+    categories: ["team"],
     screenshots: ["/assets/screenshots/straina-manage-users.png"],
     screenshotAlt:
       "Straina manage users screen showing profile roles and a role update control.",
@@ -66,7 +99,7 @@ export const projects: Project[] = [
       "Exact-copy validation, offline and empty states from the product design",
       "72 database tests plus auth, stokvel and invite integration coverage",
     ],
-    status: "Phase 2 complete · preparing for Vercel deployment",
+    status: "Live app",
     liveHref: "https://stokvelos-mu.vercel.app",
     githubHref: "https://github.com/ThamiSithole/stokvelos",
     featured: true,
@@ -112,45 +145,12 @@ export const projects: Project[] = [
       "Crowdsourced fare reports per rank and route",
       "Jobs I can afford this week filter for low-data Android use",
     ],
-    status: "Product specification approved · build in progress",
+    status: "MVP in development",
     githubHref: "https://github.com/ThamiRoneo/indlela-mvp",
     categories: ["mobile"],
     screenshots: ["/assets/screenshots/indlela-mvp-home.png"],
     screenshotAlt:
       "Indlela MVP home screen showing job opportunities ranked by net gain after estimated daily transport costs.",
-  },
-  {
-    name: "opengradeloop",
-    eyebrow: "Individual project · AI education",
-    summary:
-      "An AI-powered K-12 math tutor that marks submitted work against curriculum rubrics, tracks mastery by topic, and points each learner to the next prerequisite worth practising.",
-    problem:
-      "A correct or incorrect final answer does not show which reasoning step or prerequisite is blocking a learner, so feedback and practice can easily miss the actual gap.",
-    role: "Full-stack delivery across the Next.js learning app, FastAPI grading and tutor APIs, mastery and practice services, pgvector retrieval, and Celery workers.",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Clerk",
-      "FastAPI",
-      "PostgreSQL",
-      "pgvector",
-      "Celery",
-      "Redis",
-      "Gemini",
-    ],
-    highlights: [
-      "Criterion-level rubric feedback for typed and photographed math working",
-      "Mastery scores, gap reports, and prerequisite-aware next steps by topic",
-      "Adaptive practice plus a Socratic tutor with rendered math and structured visual working",
-    ],
-    status: "Live app",
-    liveHref: "https://frontend-rose-seven-61.vercel.app/",
-    githubHref: "https://github.com/ThamiRoneo/opengradeloop",
-    categories: ["ai", "backend"],
-    screenshots: ["/assets/screenshots/opengradeloop-dashboard.png"],
-    screenshotAlt:
-      "opengradeloop dashboard showing curriculum mastery, focus topics and recent submissions.",
   },
   {
     name: "Toro Coffee Redesign",
