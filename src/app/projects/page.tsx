@@ -17,8 +17,8 @@ export default function ProjectsPage() {
           Work that solves a named problem.
         </h1>
         <p className="mt-6 text-base leading-relaxed text-muted">
-          Each entry records the problem, my role, the tools used and what was delivered. The
-          capstone comes first, followed by team and individual builds.
+          OpenGradeLoop leads the list. Each entry records the problem, my role, the tools used and
+          what was delivered.
         </p>
       </section>
 
