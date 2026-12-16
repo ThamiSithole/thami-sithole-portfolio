@@ -39,7 +39,7 @@ export default function ProjectsPage() {
         <div className="grid gap-6 lg:grid-cols-2">
           <figure className="card overflow-hidden">
             <Image
-              src="/assets/screenshots/stokvelos-ledger.webp"
+              src="/assets/screenshots/stokvelos-ledger.png"
               alt="StokvelOS contributions ledger showing the current cycle, pool target, next recipient and a member deposit form."
               width={1200}
               height={887}
