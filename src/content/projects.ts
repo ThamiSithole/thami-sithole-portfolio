@@ -71,7 +71,7 @@ export const projects: Project[] = [
     githubHref: "https://github.com/ThamiSithole/stokvelos",
     featured: true,
     categories: ["featured", "capstone"],
-    screenshots: ["/assets/screenshots/stokvelos-home.webp"],
+    screenshots: ["/assets/screenshots/stokvelos-home.png"],
     screenshotAlt:
       "StokvelOS organiser home showing the active cycle and a pending contribution alert.",
   },
@@ -117,7 +117,7 @@ export const projects: Project[] = [
     categories: ["mobile"],
     screenshots: ["/assets/screenshots/indlela-mvp-home.png"],
     screenshotAlt:
-      "Indlela MVP home screen screenshot.",
+      "Indlela MVP home screen showing job opportunities ranked by net gain after estimated daily transport costs.",
   },
   {
     name: "opengradeloop",
