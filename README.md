@@ -22,7 +22,13 @@ npm run dev
 
 Open the URL printed by Next.js, usually `http://localhost:3000`.
 
-No environment variables are required. The site is static-friendly and does not call a backend.
+The portfolio guide requires server-side Groq configuration:
+
+```bash
+cp .env.example .env.local
+```
+
+Set `GROQ_API_KEY` in `.env.local`. For Vercel, add the same variable in Project Settings → Environment Variables. `GROQ_MODEL` is optional and defaults to `llama-3.3-70b-versatile`. Never commit API keys or `.env.local`.
 
 ## Checks
 
@@ -45,8 +51,9 @@ src/
     globals.css  Design tokens and base styles
     layout.tsx   Shared metadata, header and footer
     page.tsx     Home page
-  components/    Header, footer and project card
-  content/       Structured project data
+  components/    Header, footer, project cards and portfolio guide chat
+  content/       Structured project and profile data
+  lib/           Portfolio context used by the server guide
 ```
 
 ## Deployment
