@@ -41,7 +41,9 @@ const toolkit = [
   "Celery",
   "Redis",
   "Gemini",
+  "Groq",
   "Vitest",
+  "Playwright",
   "GitHub Actions",
   "Vercel",
 ];
