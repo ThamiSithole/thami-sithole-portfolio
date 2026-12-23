@@ -306,6 +306,101 @@ button {
   }
 }
 
+.portfolio-agent-shell {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.portfolio-agent-launcher {
+  display: inline-flex;
+  width: 3.5rem;
+  height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 70%, var(--color-line));
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: var(--color-ink);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.portfolio-agent-launcher:hover {
+  transform: translateY(-2px);
+  background: var(--color-accent-strong);
+}
+
+.portfolio-agent-panel {
+  width: min(24rem, calc(100vw - 2rem));
+  max-height: min(38rem, calc(100dvh - 8rem));
+  overflow: hidden;
+  background: color-mix(in srgb, var(--color-surface) 96%, transparent);
+  backdrop-filter: blur(18px);
+}
+
+.portfolio-agent-messages {
+  height: min(20rem, calc(100dvh - 20rem));
+  min-height: 12rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1rem;
+}
+
+.portfolio-agent-message {
+  max-width: 88%;
+  margin-bottom: 0.75rem;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.portfolio-agent-message-user {
+  margin-left: auto;
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+.portfolio-agent-message-assistant {
+  border: 1px solid var(--color-line);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+
+.portfolio-agent-loading {
+  color: var(--color-muted);
+  animation: portfolio-agent-pulse 900ms ease-in-out infinite alternate;
+}
+
+@keyframes portfolio-agent-pulse {
+  from { opacity: 0.45; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .portfolio-agent-shell {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .portfolio-agent-panel {
+    width: calc(100vw - 1.5rem);
+    max-height: calc(100dvh - 6rem);
+  }
+
+  .portfolio-agent-messages {
+    height: min(18rem, calc(100dvh - 18rem));
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
