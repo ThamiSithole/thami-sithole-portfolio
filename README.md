@@ -28,7 +28,7 @@ The portfolio guide requires server-side Groq configuration:
 cp .env.example .env.local
 ```
 
-Set `GROQ_API_KEY` in `.env.local`. For Vercel, add the same variable in Project Settings → Environment Variables. `GROQ_MODEL` is optional and defaults to `llama-3.3-70b-versatile`. Never commit API keys or `.env.local`.
+Set `GROQ_API_KEY` in `.env.local`. For Vercel, add the same variable in Project Settings → Environment Variables. `GROQ_MODEL` is optional and defaults to `qwen/qwen3.8-27b`. Never commit API keys or `.env.local`.
 
 ## Checks
 

@@ -90,7 +90,7 @@ export async function POST(request: NextRequest) {
     return jsonError("The portfolio guide is not configured yet.", 503);
   }
 
-  const model = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
+  const model = process.env.GROQ_MODEL || "qwen/qwen3.8-27b";
   const messages: GroqMessage[] = [
     { role: "system", content: `${systemPrompt}${getPortfolioContext()}` },
     ...cleanHistory,
