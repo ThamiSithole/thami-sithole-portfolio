@@ -36,6 +36,8 @@
   --input: var(--color-line);
   --ring: var(--color-accent);
   --radius: var(--radius-card);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.125rem);
   --step-1: clamp(1.125rem, 1.06rem + 0.32vw, 1.375rem);
   --step-2: clamp(1.375rem, 1.24rem + 0.68vw, 1.875rem);
@@ -319,21 +321,86 @@ button {
 
 .portfolio-agent-launcher {
   display: inline-flex;
-  width: 3.5rem;
-  height: 3.5rem;
+  width: 4rem;
+  height: 4rem;
   align-items: center;
   justify-content: center;
-  border: 1px solid color-mix(in srgb, var(--color-accent) 70%, var(--color-line));
+  border: 0;
   border-radius: 999px;
-  background: var(--color-accent);
-  color: var(--color-ink);
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
-  transition: transform 180ms ease, background-color 180ms ease;
+  background: transparent;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.42));
+  transition: transform 160ms var(--ease-out);
 }
 
-.portfolio-agent-launcher:hover {
-  transform: translateY(-2px);
-  background: var(--color-accent-strong);
+.agent-mascot {
+  width: 100%;
+  height: 100%;
+  animation: agent-mascot-bob 3.6s var(--ease-in-out) infinite alternate;
+}
+
+.agent-mascot-orb {
+  transform-box: view-box;
+  transform-origin: 32px 7px;
+  animation: agent-mascot-orb 2.4s var(--ease-in-out) infinite alternate;
+}
+
+.agent-mascot-eyes {
+  transform-box: view-box;
+  transform-origin: 32px 32px;
+  animation: agent-mascot-blink 5s ease-in-out infinite;
+}
+
+.agent-mascot-arm-right {
+  transform-box: view-box;
+  transform-origin: 55px 32px;
+  transition: transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .portfolio-agent-launcher:hover {
+    transform: translateY(-3px);
+  }
+
+  .portfolio-agent-launcher:hover .agent-mascot-arm-right {
+    transform: rotate(-20deg);
+  }
+}
+
+.portfolio-agent-intro {
+  width: min(21rem, calc(100vw - 2rem));
+  padding: 1rem;
+  transform-origin: bottom right;
+  animation: portfolio-agent-pop-in 220ms var(--ease-out) both;
+}
+
+.portfolio-agent-intro-mascot {
+  width: 3.25rem;
+  height: 3.25rem;
+}
+
+@keyframes agent-mascot-bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-0.25rem); }
+}
+
+@keyframes agent-mascot-orb {
+  from { opacity: 0.7; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes agent-mascot-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95%, 97% { transform: scaleY(0.1); }
+}
+
+@keyframes portfolio-agent-pop-in {
+  from { opacity: 0; transform: translateY(0.5rem) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes portfolio-agent-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .portfolio-agent-panel {
@@ -359,7 +426,6 @@ button {
   padding: 0.625rem 0.75rem;
   font-size: 0.8125rem;
   line-height: 1.55;
-  white-space: pre-wrap;
   word-break: break-word;
 }
 
@@ -367,11 +433,49 @@ button {
   margin-left: auto;
   background: var(--color-accent);
   color: var(--color-ink);
+  white-space: pre-wrap;
 }
 
 .portfolio-agent-message-assistant {
   border: 1px solid var(--color-line);
   background: var(--color-surface-2);
+  color: var(--color-text);
+  white-space: normal;
+}
+
+.portfolio-agent-send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-card);
+  background: var(--color-accent);
+  color: var(--color-ink);
+  transition: transform 180ms ease, background-color 180ms ease, opacity 180ms ease;
+}
+
+.portfolio-agent-send:hover:not(:disabled) {
+  background: var(--color-accent-strong);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .portfolio-agent-send:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+}
+
+.portfolio-agent-send:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.portfolio-agent-link {
+  color: var(--color-accent-strong);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.portfolio-agent-link:hover {
   color: var(--color-text);
 }
 
@@ -421,5 +525,15 @@ button {
 
   .skeleton-card::after {
     animation: none;
+  }
+
+  .portfolio-agent-intro {
+    animation: portfolio-agent-fade-in 200ms ease !important;
+  }
+
+  .agent-mascot,
+  .agent-mascot-orb,
+  .agent-mascot-eyes {
+    animation: none !important;
   }
 }
