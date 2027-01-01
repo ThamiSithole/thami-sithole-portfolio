@@ -96,13 +96,21 @@ export default function Hero() {
 
       <div className="relative z-20 grid min-h-[34rem] gap-12 px-6 py-16 sm:px-10 sm:py-24 lg:min-h-[38rem] lg:grid-cols-[minmax(0,1fr)_minmax(26rem,28rem)] lg:items-center lg:gap-16 lg:px-16 lg:py-28">
         <div className="max-w-xl">
-          <p className="eyebrow">Portfolio · Selected work</p>
+          <Image
+            src="/assets/anime-thami.png"
+            alt="Portrait of Thami Sithole"
+            width={160}
+            height={160}
+            sizes="(min-width: 1024px) 10rem, (min-width: 640px) 8rem, 7rem"
+            priority
+            className="size-28 rounded-[var(--radius-card)] border border-line object-cover shadow-lg sm:size-32 lg:size-40"
+          />
+          <p className="eyebrow mt-6">Portfolio · Selected work</p>
           <h1
             id="hero-title"
             className="mt-6 text-fluid-xl font-extrabold leading-[1.08] tracking-tight text-text"
           >
-            <span className="hero-line">I build software that</span>
-            <span className="hero-line hero-line-delayed">removes friction.</span>
+            <span className="hero-line">Hi, I&apos;m Thami Sithole.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-text/90">
             I&apos;m an AI-augmented software engineer building software that integrates AI into real
